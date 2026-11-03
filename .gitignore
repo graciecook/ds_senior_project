@@ -9,3 +9,4 @@ __pycache__/
 data/raw/
 outputs/
 *.docx
+data/processed/usgs_measurements_*.csv

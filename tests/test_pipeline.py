@@ -54,11 +54,15 @@ class PipelineTests(unittest.TestCase):
             ],
         )
         mock_transform.assert_called_once_with(
+            output_path=Path(
+                "data/processed/"
+                "usgs_measurements_2026-09-01_to_2026-09-02.csv"
+            ),
             json_files=[
                 Path("streamflow_page_001.json"),
                 Path("streamflow_page_002.json"),
                 Path("rainfall_page_001.json"),
-            ]
+            ],
         )
         self.assertEqual(result, (Path("measurements.csv"), 12))
 
