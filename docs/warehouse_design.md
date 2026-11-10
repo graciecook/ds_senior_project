@@ -1,9 +1,10 @@
 # Difficult Run warehouse design
 
-Status: BigQuery Sandbox proof of concept. The project is
-`difficult-run-water-quality`, the dataset is `difficult_run`, and the first
-staging table is `stg_usgs_observations` (2,708 USGS rows). The executable
-first-load SQL is in [bigquery_sample_load.sql](bigquery_sample_load.sql).
+Status: BigQuery Sandbox warehouse with an on-demand Python batch loader and
+run tracking. The project is `difficult-run-water-quality`, the dataset is
+`difficult_run`, and the original staging table is `stg_usgs_observations`
+(2,708 USGS rows). The executable first-load SQL is in
+[bigquery_sample_load.sql](bigquery_sample_load.sql).
 
 ## Purpose and grain
 
@@ -87,12 +88,19 @@ One row per candidate observation identity, selecting the latest version. Use
 this view—not the versions table—for counts, charts, and storm analysis. The
 view does not delete or modify older versions.
 
-### `etl_run` — later loader milestone
+### `etl_run` — pipeline attempts
 
-When the automated loader is implemented, record each run's ID, requested
-window, source, start/end times, status, file count, row counts, and error
-message. Its data will also need a batch-load/append path in the Sandbox. The
-sample CSV has no run record, so `etl_run` is not created in the first SQL file.
+The Python pipeline creates this table when it first writes a run record. Each
+BigQuery-enabled pipeline attempt receives a UUID run ID and a matching unique
+load batch ID. After the attempt reaches a terminal state, the pipeline appends
+one `SUCCEEDED` or `FAILED` record containing the requested date window,
+timestamps, source and file counts, extracted/transformed/loaded row counts,
+output file, load batch ID, and any caught error message.
+
+The table is append-only to remain compatible with BigQuery Sandbox. A process
+terminated outside Python's exception handling might not produce a terminal
+record; the backfill runner must also treat a missing expected window as work
+that still needs to be completed.
 
 ## First proof-of-concept load
 

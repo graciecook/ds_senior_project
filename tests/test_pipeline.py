@@ -66,6 +66,72 @@ class PipelineTests(unittest.TestCase):
         )
         self.assertEqual(result, (Path("measurements.csv"), 12))
 
+    @patch("difficult_run_pipeline.pipeline.load_run_record")
+    @patch("difficult_run_pipeline.pipeline.load_observation_versions")
+    @patch("difficult_run_pipeline.pipeline.transform_raw_folder")
+    @patch("difficult_run_pipeline.pipeline.extract_usgs_data")
+    @patch("difficult_run_pipeline.pipeline.USGS_SOURCES", SOURCES)
+    def test_bigquery_run_is_loaded_and_tracked(
+        self,
+        mock_extract,
+        mock_transform,
+        mock_load_observations,
+        mock_load_run,
+    ):
+        mock_extract.side_effect = [
+            ([Path("streamflow.json")], 10),
+            ([Path("rainfall.json")], 2),
+        ]
+        mock_transform.return_value = (Path("measurements.csv"), 12)
+        mock_load_observations.return_value = {
+            "table_id": "test-project.difficult_run.observation_versions",
+            "output_rows": 12,
+        }
+        mock_load_run.return_value = {
+            "table_id": "test-project.difficult_run.etl_run",
+            "output_rows": 1,
+        }
+
+        run_pipeline(
+            "2023-02-01",
+            "2023-02-02",
+            bigquery_project_id="test-project",
+        )
+
+        run_record = mock_load_run.call_args.args[0]
+        self.assertEqual(run_record["status"], "SUCCEEDED")
+        self.assertEqual(run_record["file_count"], 2)
+        self.assertEqual(run_record["extracted_row_count"], 12)
+        self.assertEqual(run_record["transformed_row_count"], 12)
+        self.assertEqual(run_record["loaded_row_count"], 12)
+        self.assertEqual(
+            mock_load_observations.call_args.kwargs["load_batch_id"],
+            run_record["load_batch_id"],
+        )
+
+    @patch("difficult_run_pipeline.pipeline.load_run_record")
+    @patch("difficult_run_pipeline.pipeline.extract_usgs_data")
+    @patch("difficult_run_pipeline.pipeline.USGS_SOURCES", SOURCES)
+    def test_bigquery_failure_is_tracked(
+        self,
+        mock_extract,
+        mock_load_run,
+    ):
+        mock_extract.side_effect = RuntimeError("USGS request failed")
+
+        with self.assertRaisesRegex(RuntimeError, "USGS request failed"):
+            run_pipeline(
+                "2023-02-01",
+                "2023-02-02",
+                bigquery_project_id="test-project",
+            )
+
+        run_record = mock_load_run.call_args.args[0]
+        self.assertEqual(run_record["status"], "FAILED")
+        self.assertEqual(run_record["file_count"], 0)
+        self.assertEqual(run_record["extracted_row_count"], 0)
+        self.assertIn("USGS request failed", run_record["error_message"])
+
     @patch("difficult_run_pipeline.pipeline.transform_raw_folder")
     @patch("difficult_run_pipeline.pipeline.extract_usgs_data")
     @patch("difficult_run_pipeline.pipeline.USGS_SOURCES", SOURCES)
