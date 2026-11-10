@@ -20,6 +20,7 @@ dev = [
 
 [project.scripts]
 difficult-run-pipeline = "difficult_run_pipeline.pipeline:main"
+difficult-run-backfill = "difficult_run_pipeline.backfill:main"
 
 [tool.setuptools.packages.find]
 where = ["source"]
