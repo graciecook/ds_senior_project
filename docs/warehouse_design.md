@@ -102,6 +102,21 @@ terminated outside Python's exception handling might not produce a terminal
 record; the backfill runner must also treat a missing expected window as work
 that still needs to be completed.
 
+## Historical backfill
+
+The `difficult-run-backfill` command divides a requested historical range into
+monthly windows and runs the existing tracked pipeline for each window in
+order. It stops on the first failed month so the problem can be investigated
+before later months are attempted. Use `--dry-run` first to inspect the plan
+without making API requests or loading BigQuery.
+
+The USGS date filter includes both window boundaries. Neighboring months can
+therefore contain the same midnight observation at their shared boundary.
+Those copies are retained as versions, while `fact_observation_current`
+returns one current observation for the candidate identity. Restart a failed
+backfill at the failed window's start date rather than automatically rerunning
+the entire range.
+
 ## First proof-of-concept load
 
 1. Run `docs/bigquery_sample_load.sql` in BigQuery Studio against the verified
