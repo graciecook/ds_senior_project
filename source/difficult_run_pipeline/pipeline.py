@@ -1,12 +1,17 @@
 """Run the USGS extraction, transformation, and validation pipeline."""
 
 import argparse
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
+from uuid import uuid4
 
 from difficult_run_pipeline.config import USGS_SOURCES
 from difficult_run_pipeline.extract import extract_usgs_data
 from difficult_run_pipeline.load import load_observation_versions
+from difficult_run_pipeline.tracking import (
+    build_run_record,
+    load_run_record,
+)
 from difficult_run_pipeline.transform import transform_raw_folder
 
 
@@ -27,55 +32,124 @@ def run_pipeline(
 ):
     """Extract, transform, validate, and optionally load USGS data."""
 
+    run_id = str(uuid4())
+    started_at_utc = datetime.now(timezone.utc).isoformat()
+    load_batch_id = f"usgs_{start_date}_to_{end_date}_{run_id}"
+
     print(
+        f"Run {run_id}: "
         f"Retrieving {len(USGS_SOURCES)} USGS sources "
         f"from {start_date} through {end_date}."
     )
 
     downloaded_files = []
+    extracted_row_count = 0
+    transformed_row_count = 0
+    loaded_row_count = 0
+    output_file = None
 
-    for source in USGS_SOURCES:
-        output_paths, record_count = extract_usgs_data(
-            monitoring_location_id=source["location_id"],
-            parameter_code=source["parameter_code"],
-            start_date=start_date,
-            end_date=end_date,
-            output_name=f"{source['name']}_{start_date}_to_{end_date}",
+    try:
+        for source in USGS_SOURCES:
+            output_paths, record_count = extract_usgs_data(
+                monitoring_location_id=source["location_id"],
+                parameter_code=source["parameter_code"],
+                start_date=start_date,
+                end_date=end_date,
+                output_name=(
+                    f"{source['name']}_{start_date}_to_{end_date}"
+                ),
+            )
+            downloaded_files.extend(output_paths)
+            extracted_row_count += record_count
+
+            print(
+                f"Saved {record_count} records for {source['name']} "
+                f"across {len(output_paths)} page(s)"
+            )
+
+        # transform_raw_folder also validates the resulting CSV.
+        processed_output = Path("data/processed") / (
+            f"usgs_measurements_{start_date}_to_{end_date}.csv"
         )
-        downloaded_files.extend(output_paths)
 
+        output_file, transformed_row_count = transform_raw_folder(
+            output_path=processed_output,
+            json_files=downloaded_files,
+        )
+        print("Pipeline completed successfully.")
         print(
-            f"Saved {record_count} records for {source['name']} "
-            f"across {len(output_paths)} page(s)"
+            f"Saved {transformed_row_count} measurements to "
+            f"{output_file}"
         )
 
-    # transform_raw_folder also validates the resulting CSV.
-    processed_output = Path("data/processed") / (
-        f"usgs_measurements_{start_date}_to_{end_date}.csv"
-    )
+        if bigquery_project_id:
+            load_result = load_observation_versions(
+                output_file,
+                project_id=bigquery_project_id,
+                load_batch_id=load_batch_id,
+            )
+            loaded_row_count = load_result["output_rows"] or 0
 
-    output_file, row_count = transform_raw_folder(
-        output_path=processed_output,
-        json_files=downloaded_files,
-    )
-    print(f"Pipeline completed successfully.")
-    print(f"Saved {row_count} measurements to {output_file}")
+            print(
+                f"Loaded {loaded_row_count} rows into "
+                f"{load_result['table_id']}"
+            )
+    except Exception as error:
+        if bigquery_project_id:
+            failed_record = build_run_record(
+                requested_start_date=start_date,
+                requested_end_date=end_date,
+                status="FAILED",
+                source_count=len(USGS_SOURCES),
+                file_count=len(downloaded_files),
+                extracted_row_count=extracted_row_count,
+                transformed_row_count=transformed_row_count,
+                loaded_row_count=loaded_row_count,
+                started_at_utc=started_at_utc,
+                output_file=output_file,
+                load_batch_id=load_batch_id,
+                error_message=f"{type(error).__name__}: {error}",
+                run_id=run_id,
+            )
+
+            try:
+                load_run_record(
+                    failed_record,
+                    project_id=bigquery_project_id,
+                )
+            except Exception as tracking_error:
+                print(
+                    "Warning: failed to write the run-tracking record: "
+                    f"{tracking_error}"
+                )
+
+        raise
 
     if bigquery_project_id:
-        load_result = load_observation_versions(
-            output_file,
+        successful_record = build_run_record(
+            requested_start_date=start_date,
+            requested_end_date=end_date,
+            status="SUCCEEDED",
+            source_count=len(USGS_SOURCES),
+            file_count=len(downloaded_files),
+            extracted_row_count=extracted_row_count,
+            transformed_row_count=transformed_row_count,
+            loaded_row_count=loaded_row_count,
+            started_at_utc=started_at_utc,
+            output_file=output_file,
+            load_batch_id=load_batch_id,
+            run_id=run_id,
+        )
+        tracking_result = load_run_record(
+            successful_record,
             project_id=bigquery_project_id,
-            load_batch_id=(
-                f"usgs_{start_date}_to_{end_date}"
-            ),
         )
-
         print(
-            f"Loaded {load_result['output_rows']} rows into "
-            f"{load_result['table_id']}"
+            f"Recorded run {run_id} in "
+            f"{tracking_result['table_id']}"
         )
 
-    return output_file, row_count
+    return output_file, transformed_row_count
 
 
 def main():
