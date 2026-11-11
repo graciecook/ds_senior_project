@@ -117,6 +117,20 @@ returns one current observation for the candidate identity. Restart a failed
 backfill at the failed window's start date rather than automatically rerunning
 the entire range.
 
+## Post-backfill audit
+
+The `difficult-run-warehouse-audit` command reads
+`fact_observation_current` rather than downloading the historical record from
+USGS again. It writes three CSV summaries: overall source coverage and gaps,
+monthly source coverage, and ETL run history. Expected cadence is inferred as
+the most common positive interval for each source time series. Intervals more
+than 1.5 times that cadence are counted as gaps, and monthly coverage compares
+observed rows with the count expected at that cadence.
+
+The audit is diagnostic. Missing sensor observations remain missing and are
+not interpolated, deleted, or treated as pipeline failures. Review unusually
+large gaps and low-coverage months before creating analytical features.
+
 ## First proof-of-concept load
 
 1. Run `docs/bigquery_sample_load.sql` in BigQuery Studio against the verified

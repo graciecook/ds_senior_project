@@ -21,6 +21,7 @@ dev = [
 [project.scripts]
 difficult-run-pipeline = "difficult_run_pipeline.pipeline:main"
 difficult-run-backfill = "difficult_run_pipeline.backfill:main"
+difficult-run-warehouse-audit = "difficult_run_pipeline.warehouse_audit:main"
 
 [tool.setuptools.packages.find]
 where = ["source"]
