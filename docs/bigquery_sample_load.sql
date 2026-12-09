@@ -34,6 +34,7 @@ SELECT DISTINCT
     WHEN '00300' THEN 'dissolved_oxygen'
     WHEN '00400' THEN 'ph'
     WHEN '63680' THEN 'turbidity'
+    WHEN '99133' THEN 'nitrate_plus_nitrite'
     WHEN '00045' THEN 'rainfall'
   END AS parameter_name,
   CASE parameter_code

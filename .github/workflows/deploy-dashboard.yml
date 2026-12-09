@@ -1,0 +1,58 @@
+# Builds the Observable dashboard and publishes it to GitHub Pages.
+#
+# Runs whenever dashboard files change on main, including the daily data
+# refresh, and can be started by hand from the Actions tab. The build only
+# reads the data files committed under observable_dashboard/src/data, so it
+# needs no BigQuery or USGS credentials.
+
+name: Publish dashboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "observable_dashboard/**"
+      - ".github/workflows/deploy-dashboard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publish at a time; a newer run waits rather than cancelling one mid-deploy.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: observable_dashboard
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: observable_dashboard/package-lock.json
+      - run: npm ci
+      - run: npm run build
+        env:
+          OBSERVABLE_TELEMETRY_DISABLE: "true"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: observable_dashboard/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

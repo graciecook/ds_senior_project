@@ -1,0 +1,941 @@
+station,indicator,month,observed_days,expected_days,coverage
+South Fork,Nitrate,2023-02,28,28,1
+South Fork,Nitrate,2023-03,31,31,1
+South Fork,Nitrate,2023-04,30,30,1
+South Fork,Nitrate,2023-05,31,31,1
+South Fork,Nitrate,2023-06,30,30,1
+South Fork,Nitrate,2023-07,16,31,0.516129032258065
+South Fork,Nitrate,2023-08,30,31,0.967741935483871
+South Fork,Nitrate,2023-09,30,30,1
+South Fork,Nitrate,2023-10,31,31,1
+South Fork,Nitrate,2023-11,28,30,0.933333333333333
+South Fork,Nitrate,2023-12,24,31,0.774193548387097
+South Fork,Nitrate,2024-01,31,31,1
+South Fork,Nitrate,2024-02,29,29,1
+South Fork,Nitrate,2024-03,29,31,0.935483870967742
+South Fork,Nitrate,2024-04,30,30,1
+South Fork,Nitrate,2024-05,31,31,1
+South Fork,Nitrate,2024-06,30,30,1
+South Fork,Nitrate,2024-08,30,31,0.967741935483871
+South Fork,Nitrate,2024-09,30,30,1
+South Fork,Nitrate,2024-11,30,30,1
+South Fork,Nitrate,2024-12,31,31,1
+South Fork,Nitrate,2025-01,31,31,1
+South Fork,Nitrate,2025-02,28,28,1
+South Fork,Nitrate,2025-03,31,31,1
+South Fork,Nitrate,2025-04,22,30,0.733333333333333
+South Fork,Nitrate,2025-05,29,31,0.935483870967742
+South Fork,Nitrate,2025-06,30,30,1
+South Fork,Nitrate,2025-07,28,31,0.903225806451613
+South Fork,Nitrate,2025-09,30,30,1
+South Fork,Nitrate,2025-10,31,31,1
+South Fork,Nitrate,2025-11,30,30,1
+South Fork,Nitrate,2025-12,31,31,1
+South Fork,Nitrate,2026-01,31,31,1
+South Fork,Nitrate,2026-03,29,31,0.935483870967742
+South Fork,Nitrate,2026-04,30,30,1
+South Fork,Nitrate,2026-06,30,30,1
+South Fork,Nitrate,2026-07,25,31,0.806451612903226
+South Fork,Nitrate,2026-08,30,31,0.967741935483871
+South Fork,Nitrate,2026-10,16,31,0.516129032258065
+South Fork,Nitrate,2026-11,10,30,0.333333333333333
+Fox Lake,Streamflow,2023-02,28,28,1
+Fox Lake,Streamflow,2023-03,31,31,1
+Fox Lake,Streamflow,2023-04,30,30,1
+Fox Lake,Streamflow,2023-05,31,31,1
+Fox Lake,Streamflow,2023-06,30,30,1
+Fox Lake,Streamflow,2023-07,31,31,1
+Fox Lake,Streamflow,2023-08,31,31,1
+Fox Lake,Streamflow,2023-09,30,30,1
+Fox Lake,Streamflow,2023-11,30,30,1
+Fox Lake,Streamflow,2023-12,31,31,1
+Fox Lake,Streamflow,2024-01,31,31,1
+Fox Lake,Streamflow,2024-02,29,29,1
+Fox Lake,Streamflow,2024-03,31,31,1
+Fox Lake,Streamflow,2024-04,30,30,1
+Fox Lake,Streamflow,2024-05,31,31,1
+Fox Lake,Streamflow,2024-06,30,30,1
+Fox Lake,Streamflow,2024-07,31,31,1
+Fox Lake,Streamflow,2024-08,31,31,1
+Fox Lake,Streamflow,2024-09,30,30,1
+Fox Lake,Streamflow,2024-10,31,31,1
+Fox Lake,Streamflow,2024-11,30,30,1
+Fox Lake,Streamflow,2024-12,31,31,1
+Fox Lake,Streamflow,2025-01,31,31,1
+Fox Lake,Streamflow,2025-02,28,28,1
+Fox Lake,Streamflow,2025-03,31,31,1
+Fox Lake,Streamflow,2025-04,30,30,1
+Fox Lake,Streamflow,2025-05,31,31,1
+Fox Lake,Streamflow,2025-06,30,30,1
+Fox Lake,Streamflow,2025-07,31,31,1
+Fox Lake,Streamflow,2025-08,31,31,1
+Fox Lake,Streamflow,2025-09,30,30,1
+Fox Lake,Streamflow,2025-10,31,31,1
+Fox Lake,Streamflow,2025-11,30,30,1
+Fox Lake,Streamflow,2025-12,31,31,1
+Fox Lake,Streamflow,2026-01,31,31,1
+Fox Lake,Streamflow,2026-03,31,31,1
+Fox Lake,Streamflow,2026-04,30,30,1
+Fox Lake,Streamflow,2026-05,31,31,1
+Fox Lake,Streamflow,2026-06,30,30,1
+Fox Lake,Streamflow,2026-07,31,31,1
+Fox Lake,Streamflow,2026-08,31,31,1
+Fox Lake,Streamflow,2026-09,30,30,1
+Fox Lake,Streamflow,2026-10,31,31,1
+Fox Lake,Turbidity,2023-03,31,31,1
+Fox Lake,Turbidity,2023-04,20,30,0.666666666666667
+Fox Lake,Turbidity,2023-05,31,31,1
+Fox Lake,Turbidity,2023-06,30,30,1
+Fox Lake,Turbidity,2023-08,27,31,0.870967741935484
+Fox Lake,Turbidity,2023-09,30,30,1
+Fox Lake,Turbidity,2023-10,31,31,1
+Fox Lake,Turbidity,2023-11,30,30,1
+Fox Lake,Turbidity,2024-01,31,31,1
+Fox Lake,Turbidity,2024-03,31,31,1
+Fox Lake,Turbidity,2024-04,30,30,1
+Fox Lake,Turbidity,2024-05,29,31,0.935483870967742
+Fox Lake,Turbidity,2024-06,28,30,0.933333333333333
+Fox Lake,Turbidity,2024-07,28,31,0.903225806451613
+Fox Lake,Turbidity,2024-08,31,31,1
+Fox Lake,Turbidity,2024-09,30,30,1
+Fox Lake,Turbidity,2024-12,31,31,1
+Fox Lake,Turbidity,2025-01,31,31,1
+Fox Lake,Turbidity,2025-02,28,28,1
+Fox Lake,Turbidity,2025-03,31,31,1
+Fox Lake,Turbidity,2025-04,30,30,1
+Fox Lake,Turbidity,2025-05,31,31,1
+Fox Lake,Turbidity,2025-06,26,30,0.866666666666667
+Fox Lake,Turbidity,2025-07,28,31,0.903225806451613
+Fox Lake,Turbidity,2025-09,30,30,1
+Fox Lake,Turbidity,2025-10,28,31,0.903225806451613
+Fox Lake,Turbidity,2025-11,30,30,1
+Fox Lake,Turbidity,2025-12,30,31,0.967741935483871
+Fox Lake,Turbidity,2026-01,30,31,0.967741935483871
+Fox Lake,Turbidity,2026-02,26,28,0.928571428571429
+Fox Lake,Turbidity,2026-04,30,30,1
+Fox Lake,Turbidity,2026-05,31,31,1
+Fox Lake,Turbidity,2026-06,29,30,0.966666666666667
+Fox Lake,Turbidity,2026-07,28,31,0.903225806451613
+Fox Lake,Turbidity,2026-08,31,31,1
+Fox Lake,Turbidity,2026-10,31,31,1
+South Fork,Dissolved oxygen,2023-02,28,28,1
+South Fork,Dissolved oxygen,2023-03,31,31,1
+South Fork,Dissolved oxygen,2023-04,28,30,0.933333333333333
+South Fork,Dissolved oxygen,2023-05,29,31,0.935483870967742
+South Fork,Dissolved oxygen,2023-06,30,30,1
+South Fork,Dissolved oxygen,2023-07,25,31,0.806451612903226
+South Fork,Dissolved oxygen,2023-08,29,31,0.935483870967742
+South Fork,Dissolved oxygen,2023-09,30,30,1
+South Fork,Dissolved oxygen,2023-10,31,31,1
+South Fork,Dissolved oxygen,2023-11,30,30,1
+South Fork,Dissolved oxygen,2024-01,31,31,1
+South Fork,Dissolved oxygen,2024-02,29,29,1
+South Fork,Dissolved oxygen,2024-03,29,31,0.935483870967742
+South Fork,Dissolved oxygen,2024-04,30,30,1
+South Fork,Dissolved oxygen,2024-05,31,31,1
+South Fork,Dissolved oxygen,2024-06,30,30,1
+South Fork,Dissolved oxygen,2024-07,31,31,1
+South Fork,Dissolved oxygen,2024-08,31,31,1
+South Fork,Dissolved oxygen,2024-09,30,30,1
+South Fork,Dissolved oxygen,2024-10,31,31,1
+South Fork,Dissolved oxygen,2024-11,30,30,1
+South Fork,Dissolved oxygen,2024-12,31,31,1
+South Fork,Dissolved oxygen,2025-01,31,31,1
+South Fork,Dissolved oxygen,2025-02,28,28,1
+South Fork,Dissolved oxygen,2025-03,31,31,1
+South Fork,Dissolved oxygen,2025-04,30,30,1
+South Fork,Dissolved oxygen,2025-06,30,30,1
+South Fork,Dissolved oxygen,2025-07,31,31,1
+South Fork,Dissolved oxygen,2025-08,31,31,1
+South Fork,Dissolved oxygen,2025-09,30,30,1
+South Fork,Dissolved oxygen,2025-10,31,31,1
+South Fork,Dissolved oxygen,2025-11,30,30,1
+South Fork,Dissolved oxygen,2025-12,31,31,1
+South Fork,Dissolved oxygen,2026-01,31,31,1
+South Fork,Dissolved oxygen,2026-02,28,28,1
+South Fork,Dissolved oxygen,2026-03,31,31,1
+South Fork,Dissolved oxygen,2026-04,30,30,1
+South Fork,Dissolved oxygen,2026-06,30,30,1
+South Fork,Dissolved oxygen,2026-10,31,31,1
+South Fork,Dissolved oxygen,2026-11,10,30,0.333333333333333
+Great Falls,Dissolved oxygen,2023-02,28,28,1
+Great Falls,Dissolved oxygen,2023-03,31,31,1
+Great Falls,Dissolved oxygen,2023-04,30,30,1
+Great Falls,Dissolved oxygen,2023-05,31,31,1
+Great Falls,Dissolved oxygen,2023-06,30,30,1
+Great Falls,Dissolved oxygen,2023-07,31,31,1
+Great Falls,Dissolved oxygen,2023-08,27,31,0.870967741935484
+Great Falls,Dissolved oxygen,2023-10,27,31,0.870967741935484
+Great Falls,Dissolved oxygen,2023-11,30,30,1
+Great Falls,Dissolved oxygen,2023-12,31,31,1
+Great Falls,Dissolved oxygen,2024-01,31,31,1
+Great Falls,Dissolved oxygen,2024-02,29,29,1
+Great Falls,Dissolved oxygen,2024-03,31,31,1
+Great Falls,Dissolved oxygen,2024-04,30,30,1
+Great Falls,Dissolved oxygen,2024-05,31,31,1
+Great Falls,Dissolved oxygen,2024-07,31,31,1
+Great Falls,Dissolved oxygen,2024-08,31,31,1
+Great Falls,Dissolved oxygen,2024-09,30,30,1
+Great Falls,Dissolved oxygen,2024-10,31,31,1
+Great Falls,Dissolved oxygen,2024-11,30,30,1
+Great Falls,Dissolved oxygen,2024-12,31,31,1
+Great Falls,Dissolved oxygen,2025-02,28,28,1
+Great Falls,Dissolved oxygen,2025-03,31,31,1
+Great Falls,Dissolved oxygen,2025-04,30,30,1
+Great Falls,Dissolved oxygen,2025-05,31,31,1
+Great Falls,Dissolved oxygen,2025-06,30,30,1
+Great Falls,Dissolved oxygen,2025-07,31,31,1
+Great Falls,Dissolved oxygen,2025-08,31,31,1
+Great Falls,Dissolved oxygen,2025-09,30,30,1
+Great Falls,Dissolved oxygen,2025-10,31,31,1
+Great Falls,Dissolved oxygen,2025-11,30,30,1
+Great Falls,Dissolved oxygen,2025-12,31,31,1
+Great Falls,Dissolved oxygen,2026-01,31,31,1
+Great Falls,Dissolved oxygen,2026-02,28,28,1
+Great Falls,Dissolved oxygen,2026-03,27,31,0.870967741935484
+Great Falls,Dissolved oxygen,2026-04,25,30,0.833333333333333
+Great Falls,Dissolved oxygen,2026-05,31,31,1
+Great Falls,Dissolved oxygen,2026-06,30,30,1
+Great Falls,Dissolved oxygen,2026-09,30,30,1
+Great Falls,Dissolved oxygen,2026-10,31,31,1
+Great Falls,Dissolved oxygen,2026-11,10,30,0.333333333333333
+Fox Lake,Specific conductance,2023-02,28,28,1
+Fox Lake,Specific conductance,2023-03,31,31,1
+Fox Lake,Specific conductance,2023-04,30,30,1
+Fox Lake,Specific conductance,2023-05,31,31,1
+Fox Lake,Specific conductance,2023-06,30,30,1
+Fox Lake,Specific conductance,2023-08,26,31,0.838709677419355
+Fox Lake,Specific conductance,2023-09,30,30,1
+Fox Lake,Specific conductance,2023-10,31,31,1
+Fox Lake,Specific conductance,2023-11,30,30,1
+Fox Lake,Specific conductance,2024-01,31,31,1
+Fox Lake,Specific conductance,2024-02,29,29,1
+Fox Lake,Specific conductance,2024-04,30,30,1
+Fox Lake,Specific conductance,2024-06,30,30,1
+Fox Lake,Specific conductance,2024-08,31,31,1
+Fox Lake,Specific conductance,2024-09,30,30,1
+Fox Lake,Specific conductance,2024-10,31,31,1
+Fox Lake,Specific conductance,2024-11,30,30,1
+Fox Lake,Specific conductance,2025-01,31,31,1
+Fox Lake,Specific conductance,2025-02,28,28,1
+Fox Lake,Specific conductance,2025-03,31,31,1
+Fox Lake,Specific conductance,2025-04,30,30,1
+Fox Lake,Specific conductance,2025-05,31,31,1
+Fox Lake,Specific conductance,2025-06,26,30,0.866666666666667
+Fox Lake,Specific conductance,2025-07,27,31,0.870967741935484
+Fox Lake,Specific conductance,2025-08,31,31,1
+Fox Lake,Specific conductance,2025-09,30,30,1
+Fox Lake,Specific conductance,2025-10,31,31,1
+Fox Lake,Specific conductance,2025-11,30,30,1
+Fox Lake,Specific conductance,2026-02,26,28,0.928571428571429
+Fox Lake,Specific conductance,2026-03,31,31,1
+Fox Lake,Specific conductance,2026-04,30,30,1
+Fox Lake,Specific conductance,2026-05,31,31,1
+Fox Lake,Specific conductance,2026-06,30,30,1
+Fox Lake,Specific conductance,2026-07,31,31,1
+Fox Lake,Specific conductance,2026-08,31,31,1
+Fox Lake,Specific conductance,2026-09,30,30,1
+Fox Lake,Specific conductance,2026-10,31,31,1
+Fox Lake,Specific conductance,2026-11,10,30,0.333333333333333
+Great Falls,Nitrate,2023-02,28,28,1
+Great Falls,Nitrate,2023-03,31,31,1
+Great Falls,Nitrate,2023-04,27,30,0.9
+Great Falls,Nitrate,2023-05,29,31,0.935483870967742
+Great Falls,Nitrate,2023-06,30,30,1
+Great Falls,Nitrate,2023-07,31,31,1
+Great Falls,Nitrate,2023-08,26,31,0.838709677419355
+Great Falls,Nitrate,2023-09,28,30,0.933333333333333
+Great Falls,Nitrate,2023-10,30,31,0.967741935483871
+Great Falls,Nitrate,2023-11,25,30,0.833333333333333
+Great Falls,Nitrate,2023-12,25,31,0.806451612903226
+Great Falls,Nitrate,2024-01,29,31,0.935483870967742
+Great Falls,Nitrate,2024-02,27,29,0.931034482758621
+Great Falls,Nitrate,2024-03,30,31,0.967741935483871
+Great Falls,Nitrate,2024-04,27,30,0.9
+Great Falls,Nitrate,2024-05,25,31,0.806451612903226
+Great Falls,Nitrate,2024-06,24,30,0.8
+Great Falls,Nitrate,2024-07,28,31,0.903225806451613
+Great Falls,Nitrate,2024-08,31,31,1
+Great Falls,Nitrate,2024-09,26,30,0.866666666666667
+Great Falls,Nitrate,2024-10,31,31,1
+Great Falls,Nitrate,2024-11,30,30,1
+Great Falls,Nitrate,2025-01,31,31,1
+Great Falls,Nitrate,2025-02,28,28,1
+Great Falls,Nitrate,2025-03,31,31,1
+Great Falls,Nitrate,2025-04,30,30,1
+Great Falls,Nitrate,2025-05,31,31,1
+Great Falls,Nitrate,2025-06,30,30,1
+Great Falls,Nitrate,2025-07,25,31,0.806451612903226
+Great Falls,Nitrate,2025-09,29,30,0.966666666666667
+Great Falls,Nitrate,2025-10,31,31,1
+Great Falls,Nitrate,2025-11,30,30,1
+Great Falls,Nitrate,2026-03,31,31,1
+Great Falls,Nitrate,2026-04,30,30,1
+Great Falls,Nitrate,2026-05,31,31,1
+Great Falls,Nitrate,2026-06,28,30,0.933333333333333
+Great Falls,Nitrate,2026-08,31,31,1
+Great Falls,Nitrate,2026-09,30,30,1
+Great Falls,Nitrate,2026-10,31,31,1
+South Fork,pH,2023-04,30,30,1
+South Fork,pH,2023-05,31,31,1
+South Fork,pH,2023-06,30,30,1
+South Fork,pH,2023-07,28,31,0.903225806451613
+South Fork,pH,2023-09,30,30,1
+South Fork,pH,2023-10,31,31,1
+South Fork,pH,2023-12,31,31,1
+South Fork,pH,2024-02,29,29,1
+South Fork,pH,2024-03,29,31,0.935483870967742
+South Fork,pH,2024-04,30,30,1
+South Fork,pH,2024-05,31,31,1
+South Fork,pH,2024-07,31,31,1
+South Fork,pH,2024-08,31,31,1
+South Fork,pH,2024-09,30,30,1
+South Fork,pH,2024-10,31,31,1
+South Fork,pH,2024-12,31,31,1
+South Fork,pH,2025-01,31,31,1
+South Fork,pH,2025-02,28,28,1
+South Fork,pH,2025-03,31,31,1
+South Fork,pH,2025-04,30,30,1
+South Fork,pH,2025-05,31,31,1
+South Fork,pH,2025-06,30,30,1
+South Fork,pH,2025-07,31,31,1
+South Fork,pH,2025-08,31,31,1
+South Fork,pH,2025-09,23,30,0.766666666666667
+South Fork,pH,2025-10,31,31,1
+South Fork,pH,2025-11,30,30,1
+South Fork,pH,2025-12,31,31,1
+South Fork,pH,2026-01,31,31,1
+South Fork,pH,2026-02,28,28,1
+South Fork,pH,2026-03,31,31,1
+South Fork,pH,2026-04,30,30,1
+South Fork,pH,2026-05,31,31,1
+South Fork,pH,2026-06,30,30,1
+South Fork,pH,2026-07,31,31,1
+South Fork,pH,2026-08,31,31,1
+South Fork,pH,2026-09,30,30,1
+Great Falls,Turbidity,2023-03,31,31,1
+Great Falls,Turbidity,2023-06,30,30,1
+Great Falls,Turbidity,2023-07,30,31,0.967741935483871
+Great Falls,Turbidity,2023-08,27,31,0.870967741935484
+Great Falls,Turbidity,2023-09,27,30,0.9
+Great Falls,Turbidity,2023-11,30,30,1
+Great Falls,Turbidity,2023-12,31,31,1
+Great Falls,Turbidity,2024-01,31,31,1
+Great Falls,Turbidity,2024-02,27,29,0.931034482758621
+Great Falls,Turbidity,2024-03,30,31,0.967741935483871
+Great Falls,Turbidity,2024-04,28,30,0.933333333333333
+Great Falls,Turbidity,2024-06,30,30,1
+Great Falls,Turbidity,2024-07,31,31,1
+Great Falls,Turbidity,2024-08,28,31,0.903225806451613
+Great Falls,Turbidity,2024-09,30,30,1
+Great Falls,Turbidity,2024-11,30,30,1
+Great Falls,Turbidity,2024-12,31,31,1
+Great Falls,Turbidity,2025-01,31,31,1
+Great Falls,Turbidity,2025-02,28,28,1
+Great Falls,Turbidity,2025-04,30,30,1
+Great Falls,Turbidity,2025-05,30,31,0.967741935483871
+Great Falls,Turbidity,2025-07,28,31,0.903225806451613
+Great Falls,Turbidity,2025-08,31,31,1
+Great Falls,Turbidity,2025-09,30,30,1
+Great Falls,Turbidity,2025-10,31,31,1
+Great Falls,Turbidity,2025-12,31,31,1
+Great Falls,Turbidity,2026-01,31,31,1
+Great Falls,Turbidity,2026-02,26,28,0.928571428571429
+Great Falls,Turbidity,2026-03,27,31,0.870967741935484
+Great Falls,Turbidity,2026-04,30,30,1
+Great Falls,Turbidity,2026-05,31,31,1
+Great Falls,Turbidity,2026-06,30,30,1
+Great Falls,Turbidity,2026-07,30,31,0.967741935483871
+Great Falls,Turbidity,2026-08,31,31,1
+Great Falls,Turbidity,2026-09,30,30,1
+Great Falls,Turbidity,2026-10,31,31,1
+South Fork,Specific conductance,2023-02,28,28,1
+South Fork,Specific conductance,2023-03,31,31,1
+South Fork,Specific conductance,2023-04,28,30,0.933333333333333
+South Fork,Specific conductance,2023-06,30,30,1
+South Fork,Specific conductance,2023-08,27,31,0.870967741935484
+South Fork,Specific conductance,2023-10,31,31,1
+South Fork,Specific conductance,2023-11,30,30,1
+South Fork,Specific conductance,2023-12,31,31,1
+South Fork,Specific conductance,2024-02,29,29,1
+South Fork,Specific conductance,2024-03,29,31,0.935483870967742
+South Fork,Specific conductance,2024-04,30,30,1
+South Fork,Specific conductance,2024-05,31,31,1
+South Fork,Specific conductance,2024-06,30,30,1
+South Fork,Specific conductance,2024-07,31,31,1
+South Fork,Specific conductance,2024-08,31,31,1
+South Fork,Specific conductance,2024-09,30,30,1
+South Fork,Specific conductance,2024-10,31,31,1
+South Fork,Specific conductance,2024-11,30,30,1
+South Fork,Specific conductance,2024-12,31,31,1
+South Fork,Specific conductance,2025-01,31,31,1
+South Fork,Specific conductance,2025-02,28,28,1
+South Fork,Specific conductance,2025-03,31,31,1
+South Fork,Specific conductance,2025-04,30,30,1
+South Fork,Specific conductance,2025-05,31,31,1
+South Fork,Specific conductance,2025-06,30,30,1
+South Fork,Specific conductance,2025-07,31,31,1
+South Fork,Specific conductance,2025-08,31,31,1
+South Fork,Specific conductance,2025-09,30,30,1
+South Fork,Specific conductance,2025-10,31,31,1
+South Fork,Specific conductance,2025-11,30,30,1
+South Fork,Specific conductance,2025-12,31,31,1
+South Fork,Specific conductance,2026-01,31,31,1
+South Fork,Specific conductance,2026-02,28,28,1
+South Fork,Specific conductance,2026-03,26,31,0.838709677419355
+South Fork,Specific conductance,2026-04,30,30,1
+South Fork,Specific conductance,2026-05,31,31,1
+South Fork,Specific conductance,2026-06,30,30,1
+South Fork,Specific conductance,2026-08,31,31,1
+South Fork,Specific conductance,2026-09,30,30,1
+South Fork,Specific conductance,2026-10,31,31,1
+Great Falls,Water temperature,2023-03,31,31,1
+Great Falls,Water temperature,2023-04,30,30,1
+Great Falls,Water temperature,2023-05,31,31,1
+Great Falls,Water temperature,2023-06,30,30,1
+Great Falls,Water temperature,2023-07,31,31,1
+Great Falls,Water temperature,2023-08,27,31,0.870967741935484
+Great Falls,Water temperature,2023-09,30,30,1
+Great Falls,Water temperature,2023-11,30,30,1
+Great Falls,Water temperature,2023-12,31,31,1
+Great Falls,Water temperature,2024-02,29,29,1
+Great Falls,Water temperature,2024-04,30,30,1
+Great Falls,Water temperature,2024-05,31,31,1
+Great Falls,Water temperature,2024-07,31,31,1
+Great Falls,Water temperature,2024-08,31,31,1
+Great Falls,Water temperature,2024-09,30,30,1
+Great Falls,Water temperature,2024-10,31,31,1
+Great Falls,Water temperature,2024-11,30,30,1
+Great Falls,Water temperature,2024-12,31,31,1
+Great Falls,Water temperature,2025-01,31,31,1
+Great Falls,Water temperature,2025-04,30,30,1
+Great Falls,Water temperature,2025-05,31,31,1
+Great Falls,Water temperature,2025-06,30,30,1
+Great Falls,Water temperature,2025-08,31,31,1
+Great Falls,Water temperature,2025-09,30,30,1
+Great Falls,Water temperature,2025-10,31,31,1
+Great Falls,Water temperature,2025-11,30,30,1
+Great Falls,Water temperature,2025-12,31,31,1
+Great Falls,Water temperature,2026-01,31,31,1
+Great Falls,Water temperature,2026-03,31,31,1
+Great Falls,Water temperature,2026-04,30,30,1
+Great Falls,Water temperature,2026-05,31,31,1
+Great Falls,Water temperature,2026-06,30,30,1
+Great Falls,Water temperature,2026-07,30,31,0.967741935483871
+Great Falls,Water temperature,2026-08,31,31,1
+Great Falls,Water temperature,2026-09,30,30,1
+Great Falls,Water temperature,2026-10,31,31,1
+Great Falls,Water temperature,2026-11,10,30,0.333333333333333
+Fox Lake,pH,2023-02,28,28,1
+Fox Lake,pH,2023-03,31,31,1
+Fox Lake,pH,2023-04,30,30,1
+Fox Lake,pH,2023-06,30,30,1
+Fox Lake,pH,2023-07,28,31,0.903225806451613
+Fox Lake,pH,2023-08,25,31,0.806451612903226
+Fox Lake,pH,2023-09,30,30,1
+Fox Lake,pH,2023-10,31,31,1
+Fox Lake,pH,2023-11,30,30,1
+Fox Lake,pH,2023-12,31,31,1
+Fox Lake,pH,2024-01,31,31,1
+Fox Lake,pH,2024-02,29,29,1
+Fox Lake,pH,2024-03,31,31,1
+Fox Lake,pH,2024-05,31,31,1
+Fox Lake,pH,2024-06,30,30,1
+Fox Lake,pH,2024-07,31,31,1
+Fox Lake,pH,2024-08,31,31,1
+Fox Lake,pH,2024-09,30,30,1
+Fox Lake,pH,2024-10,31,31,1
+Fox Lake,pH,2024-11,30,30,1
+Fox Lake,pH,2025-01,31,31,1
+Fox Lake,pH,2025-02,28,28,1
+Fox Lake,pH,2025-04,30,30,1
+Fox Lake,pH,2025-05,31,31,1
+Fox Lake,pH,2025-07,28,31,0.903225806451613
+Fox Lake,pH,2025-09,30,30,1
+Fox Lake,pH,2025-10,31,31,1
+Fox Lake,pH,2025-11,30,30,1
+Fox Lake,pH,2026-01,31,31,1
+Fox Lake,pH,2026-03,31,31,1
+Fox Lake,pH,2026-04,30,30,1
+Fox Lake,pH,2026-05,31,31,1
+Fox Lake,pH,2026-06,30,30,1
+Fox Lake,pH,2026-07,31,31,1
+Fox Lake,pH,2026-08,31,31,1
+Fox Lake,pH,2026-09,30,30,1
+South Fork,Water temperature,2023-02,28,28,1
+South Fork,Water temperature,2023-03,31,31,1
+South Fork,Water temperature,2023-04,30,30,1
+South Fork,Water temperature,2023-05,31,31,1
+South Fork,Water temperature,2023-07,26,31,0.838709677419355
+South Fork,Water temperature,2023-08,29,31,0.935483870967742
+South Fork,Water temperature,2023-09,30,30,1
+South Fork,Water temperature,2023-10,31,31,1
+South Fork,Water temperature,2023-11,30,30,1
+South Fork,Water temperature,2023-12,31,31,1
+South Fork,Water temperature,2024-01,31,31,1
+South Fork,Water temperature,2024-02,29,29,1
+South Fork,Water temperature,2024-03,29,31,0.935483870967742
+South Fork,Water temperature,2024-04,30,30,1
+South Fork,Water temperature,2024-05,31,31,1
+South Fork,Water temperature,2024-08,31,31,1
+South Fork,Water temperature,2024-11,30,30,1
+South Fork,Water temperature,2024-12,31,31,1
+South Fork,Water temperature,2025-01,31,31,1
+South Fork,Water temperature,2025-02,28,28,1
+South Fork,Water temperature,2025-03,31,31,1
+South Fork,Water temperature,2025-06,30,30,1
+South Fork,Water temperature,2025-07,31,31,1
+South Fork,Water temperature,2025-08,31,31,1
+South Fork,Water temperature,2025-10,31,31,1
+South Fork,Water temperature,2025-11,30,30,1
+South Fork,Water temperature,2025-12,31,31,1
+South Fork,Water temperature,2026-02,28,28,1
+South Fork,Water temperature,2026-03,31,31,1
+South Fork,Water temperature,2026-04,30,30,1
+South Fork,Water temperature,2026-05,31,31,1
+South Fork,Water temperature,2026-07,29,31,0.935483870967742
+South Fork,Water temperature,2026-08,31,31,1
+South Fork,Water temperature,2026-11,10,30,0.333333333333333
+South Fork,Turbidity,2023-02,28,28,1
+South Fork,Turbidity,2023-03,31,31,1
+South Fork,Turbidity,2023-04,30,30,1
+South Fork,Turbidity,2023-05,29,31,0.935483870967742
+South Fork,Turbidity,2023-06,30,30,1
+South Fork,Turbidity,2023-07,28,31,0.903225806451613
+South Fork,Turbidity,2023-08,29,31,0.935483870967742
+South Fork,Turbidity,2023-09,30,30,1
+South Fork,Turbidity,2023-10,31,31,1
+South Fork,Turbidity,2023-12,29,31,0.935483870967742
+South Fork,Turbidity,2024-01,27,31,0.870967741935484
+South Fork,Turbidity,2024-02,25,29,0.862068965517241
+South Fork,Turbidity,2024-03,29,31,0.935483870967742
+South Fork,Turbidity,2024-04,30,30,1
+South Fork,Turbidity,2024-05,31,31,1
+South Fork,Turbidity,2024-06,30,30,1
+South Fork,Turbidity,2024-07,31,31,1
+South Fork,Turbidity,2024-08,31,31,1
+South Fork,Turbidity,2024-10,31,31,1
+South Fork,Turbidity,2024-11,30,30,1
+South Fork,Turbidity,2024-12,31,31,1
+South Fork,Turbidity,2025-01,31,31,1
+South Fork,Turbidity,2025-02,26,28,0.928571428571429
+South Fork,Turbidity,2025-03,31,31,1
+South Fork,Turbidity,2025-04,30,30,1
+South Fork,Turbidity,2025-06,29,30,0.966666666666667
+South Fork,Turbidity,2025-07,27,31,0.870967741935484
+South Fork,Turbidity,2025-09,30,30,1
+South Fork,Turbidity,2025-10,31,31,1
+South Fork,Turbidity,2025-11,30,30,1
+South Fork,Turbidity,2025-12,31,31,1
+South Fork,Turbidity,2026-03,31,31,1
+South Fork,Turbidity,2026-04,30,30,1
+South Fork,Turbidity,2026-05,31,31,1
+South Fork,Turbidity,2026-06,30,30,1
+South Fork,Turbidity,2026-07,28,31,0.903225806451613
+South Fork,Turbidity,2026-08,31,31,1
+South Fork,Turbidity,2026-09,30,30,1
+Great Falls,pH,2023-02,28,28,1
+Great Falls,pH,2023-03,31,31,1
+Great Falls,pH,2023-04,30,30,1
+Great Falls,pH,2023-05,31,31,1
+Great Falls,pH,2023-06,30,30,1
+Great Falls,pH,2023-07,31,31,1
+Great Falls,pH,2023-08,27,31,0.870967741935484
+Great Falls,pH,2023-09,27,30,0.9
+Great Falls,pH,2023-10,27,31,0.870967741935484
+Great Falls,pH,2023-11,30,30,1
+Great Falls,pH,2023-12,31,31,1
+Great Falls,pH,2024-01,31,31,1
+Great Falls,pH,2024-02,29,29,1
+Great Falls,pH,2024-03,31,31,1
+Great Falls,pH,2024-05,31,31,1
+Great Falls,pH,2024-06,30,30,1
+Great Falls,pH,2024-07,31,31,1
+Great Falls,pH,2024-08,31,31,1
+Great Falls,pH,2024-09,30,30,1
+Great Falls,pH,2024-10,30,31,0.967741935483871
+Great Falls,pH,2024-11,30,30,1
+Great Falls,pH,2024-12,31,31,1
+Great Falls,pH,2025-02,28,28,1
+Great Falls,pH,2025-03,31,31,1
+Great Falls,pH,2025-04,30,30,1
+Great Falls,pH,2025-05,31,31,1
+Great Falls,pH,2025-06,30,30,1
+Great Falls,pH,2025-07,31,31,1
+Great Falls,pH,2025-08,31,31,1
+Great Falls,pH,2025-09,30,30,1
+Great Falls,pH,2025-10,31,31,1
+Great Falls,pH,2025-11,30,30,1
+Great Falls,pH,2025-12,31,31,1
+Great Falls,pH,2026-01,31,31,1
+Great Falls,pH,2026-02,28,28,1
+Great Falls,pH,2026-03,31,31,1
+Great Falls,pH,2026-04,30,30,1
+Great Falls,pH,2026-06,30,30,1
+Great Falls,pH,2026-07,30,31,0.967741935483871
+Great Falls,pH,2026-08,31,31,1
+Great Falls,pH,2026-09,30,30,1
+Great Falls,pH,2026-10,31,31,1
+Great Falls,pH,2026-11,10,30,0.333333333333333
+Great Falls,Streamflow,2023-02,28,28,1
+Great Falls,Streamflow,2023-03,31,31,1
+Great Falls,Streamflow,2023-04,30,30,1
+Great Falls,Streamflow,2023-05,31,31,1
+Great Falls,Streamflow,2023-06,30,30,1
+Great Falls,Streamflow,2023-07,31,31,1
+Great Falls,Streamflow,2023-08,31,31,1
+Great Falls,Streamflow,2023-09,30,30,1
+Great Falls,Streamflow,2023-10,31,31,1
+Great Falls,Streamflow,2023-11,30,30,1
+Great Falls,Streamflow,2023-12,31,31,1
+Great Falls,Streamflow,2024-01,31,31,1
+Great Falls,Streamflow,2024-02,29,29,1
+Great Falls,Streamflow,2024-03,31,31,1
+Great Falls,Streamflow,2024-04,30,30,1
+Great Falls,Streamflow,2024-05,31,31,1
+Great Falls,Streamflow,2024-07,31,31,1
+Great Falls,Streamflow,2024-08,31,31,1
+Great Falls,Streamflow,2024-10,31,31,1
+Great Falls,Streamflow,2024-11,30,30,1
+Great Falls,Streamflow,2024-12,31,31,1
+Great Falls,Streamflow,2025-01,31,31,1
+Great Falls,Streamflow,2025-02,28,28,1
+Great Falls,Streamflow,2025-03,31,31,1
+Great Falls,Streamflow,2025-04,30,30,1
+Great Falls,Streamflow,2025-05,31,31,1
+Great Falls,Streamflow,2025-06,30,30,1
+Great Falls,Streamflow,2025-07,31,31,1
+Great Falls,Streamflow,2025-08,31,31,1
+Great Falls,Streamflow,2025-09,30,30,1
+Great Falls,Streamflow,2025-10,31,31,1
+Great Falls,Streamflow,2025-11,30,30,1
+Great Falls,Streamflow,2025-12,31,31,1
+Great Falls,Streamflow,2026-02,28,28,1
+Great Falls,Streamflow,2026-03,31,31,1
+Great Falls,Streamflow,2026-04,30,30,1
+Great Falls,Streamflow,2026-06,30,30,1
+Great Falls,Streamflow,2026-07,31,31,1
+Great Falls,Streamflow,2026-08,31,31,1
+Great Falls,Streamflow,2026-09,30,30,1
+Great Falls,Streamflow,2026-10,31,31,1
+Fox Lake,Water temperature,2023-03,31,31,1
+Fox Lake,Water temperature,2023-04,30,30,1
+Fox Lake,Water temperature,2023-05,31,31,1
+Fox Lake,Water temperature,2023-06,30,30,1
+Fox Lake,Water temperature,2023-07,28,31,0.903225806451613
+Fox Lake,Water temperature,2023-08,31,31,1
+Fox Lake,Water temperature,2023-09,30,30,1
+Fox Lake,Water temperature,2023-10,31,31,1
+Fox Lake,Water temperature,2023-11,30,30,1
+Fox Lake,Water temperature,2023-12,31,31,1
+Fox Lake,Water temperature,2024-02,29,29,1
+Fox Lake,Water temperature,2024-04,30,30,1
+Fox Lake,Water temperature,2024-05,31,31,1
+Fox Lake,Water temperature,2024-06,30,30,1
+Fox Lake,Water temperature,2024-07,31,31,1
+Fox Lake,Water temperature,2024-08,31,31,1
+Fox Lake,Water temperature,2024-09,30,30,1
+Fox Lake,Water temperature,2024-10,31,31,1
+Fox Lake,Water temperature,2024-11,30,30,1
+Fox Lake,Water temperature,2024-12,31,31,1
+Fox Lake,Water temperature,2025-01,31,31,1
+Fox Lake,Water temperature,2025-02,28,28,1
+Fox Lake,Water temperature,2025-03,31,31,1
+Fox Lake,Water temperature,2025-04,30,30,1
+Fox Lake,Water temperature,2025-05,31,31,1
+Fox Lake,Water temperature,2025-06,26,30,0.866666666666667
+Fox Lake,Water temperature,2025-07,27,31,0.870967741935484
+Fox Lake,Water temperature,2025-08,31,31,1
+Fox Lake,Water temperature,2025-09,30,30,1
+Fox Lake,Water temperature,2025-10,31,31,1
+Fox Lake,Water temperature,2025-11,30,30,1
+Fox Lake,Water temperature,2025-12,31,31,1
+Fox Lake,Water temperature,2026-01,31,31,1
+Fox Lake,Water temperature,2026-02,27,28,0.964285714285714
+Fox Lake,Water temperature,2026-04,30,30,1
+Fox Lake,Water temperature,2026-05,31,31,1
+Fox Lake,Water temperature,2026-06,30,30,1
+Fox Lake,Water temperature,2026-07,31,31,1
+Fox Lake,Water temperature,2026-08,31,31,1
+Fox Lake,Water temperature,2026-09,30,30,1
+Fox Lake,Water temperature,2026-10,31,31,1
+Fox Lake,Water temperature,2026-11,10,30,0.333333333333333
+Great Falls,Specific conductance,2023-02,28,28,1
+Great Falls,Specific conductance,2023-03,31,31,1
+Great Falls,Specific conductance,2023-04,30,30,1
+Great Falls,Specific conductance,2023-05,30,31,0.967741935483871
+Great Falls,Specific conductance,2023-07,31,31,1
+Great Falls,Specific conductance,2023-08,27,31,0.870967741935484
+Great Falls,Specific conductance,2023-09,27,30,0.9
+Great Falls,Specific conductance,2023-10,27,31,0.870967741935484
+Great Falls,Specific conductance,2023-11,30,30,1
+Great Falls,Specific conductance,2023-12,31,31,1
+Great Falls,Specific conductance,2024-01,31,31,1
+Great Falls,Specific conductance,2024-02,29,29,1
+Great Falls,Specific conductance,2024-03,31,31,1
+Great Falls,Specific conductance,2024-04,28,30,0.933333333333333
+Great Falls,Specific conductance,2024-05,31,31,1
+Great Falls,Specific conductance,2024-06,30,30,1
+Great Falls,Specific conductance,2024-07,31,31,1
+Great Falls,Specific conductance,2024-09,30,30,1
+Great Falls,Specific conductance,2024-10,31,31,1
+Great Falls,Specific conductance,2024-11,30,30,1
+Great Falls,Specific conductance,2024-12,31,31,1
+Great Falls,Specific conductance,2025-01,31,31,1
+Great Falls,Specific conductance,2025-02,28,28,1
+Great Falls,Specific conductance,2025-03,31,31,1
+Great Falls,Specific conductance,2025-04,30,30,1
+Great Falls,Specific conductance,2025-05,31,31,1
+Great Falls,Specific conductance,2025-07,29,31,0.935483870967742
+Great Falls,Specific conductance,2025-08,31,31,1
+Great Falls,Specific conductance,2025-09,30,30,1
+Great Falls,Specific conductance,2025-10,31,31,1
+Great Falls,Specific conductance,2025-11,30,30,1
+Great Falls,Specific conductance,2025-12,31,31,1
+Great Falls,Specific conductance,2026-01,31,31,1
+Great Falls,Specific conductance,2026-02,28,28,1
+Great Falls,Specific conductance,2026-03,27,31,0.870967741935484
+Great Falls,Specific conductance,2026-04,30,30,1
+Great Falls,Specific conductance,2026-05,31,31,1
+Great Falls,Specific conductance,2026-07,30,31,0.967741935483871
+Great Falls,Specific conductance,2026-08,31,31,1
+Great Falls,Specific conductance,2026-10,31,31,1
+Great Falls,Specific conductance,2026-11,10,30,0.333333333333333
+South Fork,Streamflow,2023-03,31,31,1
+South Fork,Streamflow,2023-04,30,30,1
+South Fork,Streamflow,2023-07,31,31,1
+South Fork,Streamflow,2023-08,31,31,1
+South Fork,Streamflow,2023-09,30,30,1
+South Fork,Streamflow,2023-10,31,31,1
+South Fork,Streamflow,2023-11,30,30,1
+South Fork,Streamflow,2023-12,31,31,1
+South Fork,Streamflow,2024-01,31,31,1
+South Fork,Streamflow,2024-02,29,29,1
+South Fork,Streamflow,2024-03,31,31,1
+South Fork,Streamflow,2024-04,30,30,1
+South Fork,Streamflow,2024-05,31,31,1
+South Fork,Streamflow,2024-06,30,30,1
+South Fork,Streamflow,2024-07,31,31,1
+South Fork,Streamflow,2024-08,31,31,1
+South Fork,Streamflow,2024-09,30,30,1
+South Fork,Streamflow,2024-10,31,31,1
+South Fork,Streamflow,2024-11,30,30,1
+South Fork,Streamflow,2024-12,31,31,1
+South Fork,Streamflow,2025-01,31,31,1
+South Fork,Streamflow,2025-02,28,28,1
+South Fork,Streamflow,2025-03,31,31,1
+South Fork,Streamflow,2025-04,30,30,1
+South Fork,Streamflow,2025-05,31,31,1
+South Fork,Streamflow,2025-06,30,30,1
+South Fork,Streamflow,2025-07,31,31,1
+South Fork,Streamflow,2025-08,31,31,1
+South Fork,Streamflow,2025-09,30,30,1
+South Fork,Streamflow,2025-10,31,31,1
+South Fork,Streamflow,2025-11,30,30,1
+South Fork,Streamflow,2025-12,31,31,1
+South Fork,Streamflow,2026-01,31,31,1
+South Fork,Streamflow,2026-03,31,31,1
+South Fork,Streamflow,2026-04,30,30,1
+South Fork,Streamflow,2026-05,31,31,1
+South Fork,Streamflow,2026-06,30,30,1
+South Fork,Streamflow,2026-07,31,31,1
+South Fork,Streamflow,2026-09,30,30,1
+South Fork,Streamflow,2026-10,31,31,1
+Fox Lake,Dissolved oxygen,2023-02,28,28,1
+Fox Lake,Dissolved oxygen,2023-04,30,30,1
+Fox Lake,Dissolved oxygen,2023-05,31,31,1
+Fox Lake,Dissolved oxygen,2023-06,30,30,1
+Fox Lake,Dissolved oxygen,2023-07,28,31,0.903225806451613
+Fox Lake,Dissolved oxygen,2023-08,31,31,1
+Fox Lake,Dissolved oxygen,2023-09,30,30,1
+Fox Lake,Dissolved oxygen,2023-10,31,31,1
+Fox Lake,Dissolved oxygen,2023-11,30,30,1
+Fox Lake,Dissolved oxygen,2023-12,31,31,1
+Fox Lake,Dissolved oxygen,2024-01,31,31,1
+Fox Lake,Dissolved oxygen,2024-02,29,29,1
+Fox Lake,Dissolved oxygen,2024-03,31,31,1
+Fox Lake,Dissolved oxygen,2024-04,30,30,1
+Fox Lake,Dissolved oxygen,2024-05,31,31,1
+Fox Lake,Dissolved oxygen,2024-06,30,30,1
+Fox Lake,Dissolved oxygen,2024-07,31,31,1
+Fox Lake,Dissolved oxygen,2024-09,30,30,1
+Fox Lake,Dissolved oxygen,2024-10,31,31,1
+Fox Lake,Dissolved oxygen,2024-11,30,30,1
+Fox Lake,Dissolved oxygen,2024-12,31,31,1
+Fox Lake,Dissolved oxygen,2025-01,31,31,1
+Fox Lake,Dissolved oxygen,2025-02,28,28,1
+Fox Lake,Dissolved oxygen,2025-03,31,31,1
+Fox Lake,Dissolved oxygen,2025-04,30,30,1
+Fox Lake,Dissolved oxygen,2025-05,30,31,0.967741935483871
+Fox Lake,Dissolved oxygen,2025-06,26,30,0.866666666666667
+Fox Lake,Dissolved oxygen,2025-07,28,31,0.903225806451613
+Fox Lake,Dissolved oxygen,2025-08,31,31,1
+Fox Lake,Dissolved oxygen,2025-10,31,31,1
+Fox Lake,Dissolved oxygen,2025-11,28,30,0.933333333333333
+Fox Lake,Dissolved oxygen,2026-02,26,28,0.928571428571429
+Fox Lake,Dissolved oxygen,2026-03,31,31,1
+Fox Lake,Dissolved oxygen,2026-04,30,30,1
+Fox Lake,Dissolved oxygen,2026-05,31,31,1
+Fox Lake,Dissolved oxygen,2026-06,30,30,1
+Fox Lake,Dissolved oxygen,2026-07,31,31,1
+Fox Lake,Dissolved oxygen,2026-08,19,31,0.612903225806452
+Fox Lake,Dissolved oxygen,2026-09,30,30,1
+Fox Lake,Dissolved oxygen,2026-10,31,31,1
+South Fork,Nitrate,2025-08,31,31,1
+South Fork,Nitrate,2026-02,28,28,1
+Fox Lake,Streamflow,2023-10,31,31,1
+Fox Lake,Streamflow,2026-02,28,28,1
+Fox Lake,Turbidity,2024-02,29,29,1
+Fox Lake,Turbidity,2024-10,31,31,1
+Fox Lake,Turbidity,2024-11,30,30,1
+Fox Lake,Turbidity,2025-08,28,31,0.903225806451613
+Fox Lake,Turbidity,2026-09,30,30,1
+South Fork,Dissolved oxygen,2026-07,31,31,1
+South Fork,Dissolved oxygen,2026-08,31,31,1
+Great Falls,Dissolved oxygen,2023-09,25,30,0.833333333333333
+Great Falls,Dissolved oxygen,2025-01,31,31,1
+Great Falls,Dissolved oxygen,2026-07,30,31,0.967741935483871
+Fox Lake,Specific conductance,2023-07,28,31,0.903225806451613
+Fox Lake,Specific conductance,2023-12,31,31,1
+Fox Lake,Specific conductance,2024-07,30,31,0.967741935483871
+Fox Lake,Specific conductance,2024-12,31,31,1
+Great Falls,Nitrate,2024-12,31,31,1
+Great Falls,Nitrate,2025-12,31,31,1
+South Fork,pH,2023-02,28,28,1
+South Fork,pH,2023-03,31,31,1
+South Fork,pH,2023-08,29,31,0.935483870967742
+South Fork,pH,2024-01,28,31,0.903225806451613
+South Fork,pH,2026-11,10,30,0.333333333333333
+Great Falls,Turbidity,2023-10,26,31,0.838709677419355
+Great Falls,Turbidity,2025-03,31,31,1
+Great Falls,Turbidity,2025-11,30,30,1
+South Fork,Specific conductance,2023-07,26,31,0.838709677419355
+South Fork,Specific conductance,2023-09,30,30,1
+South Fork,Specific conductance,2024-01,31,31,1
+South Fork,Specific conductance,2026-07,29,31,0.935483870967742
+Great Falls,Water temperature,2023-02,28,28,1
+Great Falls,Water temperature,2023-10,27,31,0.870967741935484
+Great Falls,Water temperature,2024-03,31,31,1
+Great Falls,Water temperature,2025-02,28,28,1
+Great Falls,Water temperature,2025-03,31,31,1
+Great Falls,Water temperature,2026-02,28,28,1
+Fox Lake,pH,2023-05,31,31,1
+Fox Lake,pH,2024-12,31,31,1
+Fox Lake,pH,2025-03,31,31,1
+Fox Lake,pH,2025-06,26,30,0.866666666666667
+Fox Lake,pH,2025-08,31,31,1
+Fox Lake,pH,2026-02,26,28,0.928571428571429
+South Fork,Water temperature,2024-07,31,31,1
+South Fork,Water temperature,2025-05,31,31,1
+South Fork,Water temperature,2025-09,30,30,1
+South Fork,Water temperature,2026-01,31,31,1
+South Fork,Water temperature,2026-09,30,30,1
+South Fork,Turbidity,2023-11,30,30,1
+South Fork,Turbidity,2024-09,30,30,1
+South Fork,Turbidity,2025-05,31,31,1
+South Fork,Turbidity,2025-08,26,31,0.838709677419355
+South Fork,Turbidity,2026-01,31,31,1
+South Fork,Turbidity,2026-02,28,28,1
+South Fork,Turbidity,2026-10,31,31,1
+Great Falls,Streamflow,2024-09,30,30,1
+Great Falls,Streamflow,2026-01,31,31,1
+Great Falls,Streamflow,2026-05,31,31,1
+Fox Lake,Water temperature,2024-01,31,31,1
+Fox Lake,Water temperature,2026-03,31,31,1
+Great Falls,Specific conductance,2024-08,28,31,0.903225806451613
+Great Falls,Specific conductance,2026-09,30,30,1
+Fox Lake,Dissolved oxygen,2024-08,31,31,1
+Fox Lake,Dissolved oxygen,2025-09,30,30,1
+South Fork,Nitrate,2026-05,31,31,1
+Fox Lake,Turbidity,2023-12,31,31,1
+Great Falls,Dissolved oxygen,2026-08,31,31,1
+Fox Lake,Specific conductance,2024-03,31,31,1
+Fox Lake,Specific conductance,2024-05,31,31,1
+South Fork,pH,2023-11,30,30,1
+South Fork,pH,2024-06,21,30,0.7
+Great Falls,Turbidity,2024-05,31,31,1
+Great Falls,Turbidity,2024-10,31,31,1
+South Fork,Specific conductance,2023-05,29,31,0.935483870967742
+South Fork,Water temperature,2023-06,30,30,1
+South Fork,Water temperature,2024-09,30,30,1
+South Fork,Water temperature,2026-10,31,31,1
+Great Falls,Streamflow,2026-11,10,30,0.333333333333333
+Great Falls,Specific conductance,2025-06,30,30,1
+Great Falls,Specific conductance,2026-06,30,30,1
+South Fork,Nitrate,2024-10,31,31,1
+South Fork,Dissolved oxygen,2023-12,29,31,0.935483870967742
+Great Falls,Water temperature,2024-01,31,31,1
+Great Falls,Specific conductance,2023-06,30,30,1
+South Fork,Dissolved oxygen,2026-09,30,30,1
+Great Falls,Nitrate,2026-02,28,28,1
+South Fork,pH,2026-10,31,31,1
+Great Falls,Water temperature,2025-07,29,31,0.935483870967742
+South Fork,Nitrate,2024-07,31,31,1
+Fox Lake,Turbidity,2023-02,28,28,1
+Fox Lake,Turbidity,2023-07,23,31,0.741935483870968
+Fox Lake,Turbidity,2026-03,31,31,1
+Fox Lake,Turbidity,2026-11,10,30,0.333333333333333
+South Fork,Dissolved oxygen,2025-05,31,31,1
+South Fork,Dissolved oxygen,2026-05,31,31,1
+Great Falls,Dissolved oxygen,2024-06,30,30,1
+Fox Lake,Specific conductance,2025-12,31,31,1
+Fox Lake,Specific conductance,2026-01,31,31,1
+Great Falls,Nitrate,2025-08,31,31,1
+Great Falls,Nitrate,2026-01,31,31,1
+Great Falls,Nitrate,2026-07,31,31,1
+Great Falls,Nitrate,2026-11,10,30,0.333333333333333
+South Fork,pH,2024-11,30,30,1
+Great Falls,Turbidity,2023-02,28,28,1
+Great Falls,Turbidity,2023-04,30,30,1
+Great Falls,Turbidity,2023-05,31,31,1
+Great Falls,Turbidity,2025-06,30,30,1
+Great Falls,Turbidity,2026-11,10,30,0.333333333333333
+South Fork,Specific conductance,2026-11,10,30,0.333333333333333
+Great Falls,Water temperature,2024-06,30,30,1
+Fox Lake,pH,2024-04,30,30,1
+Fox Lake,pH,2025-12,31,31,1
+Fox Lake,pH,2026-10,31,31,1
+Fox Lake,pH,2026-11,10,30,0.333333333333333
+South Fork,Water temperature,2024-06,30,30,1
+South Fork,Water temperature,2024-10,31,31,1
+South Fork,Water temperature,2025-04,30,30,1
+South Fork,Water temperature,2026-06,30,30,1
+South Fork,Turbidity,2026-11,10,30,0.333333333333333
+Great Falls,pH,2024-04,30,30,1
+Great Falls,pH,2025-01,31,31,1
+Great Falls,pH,2026-05,31,31,1
+Great Falls,Streamflow,2024-06,30,30,1
+Fox Lake,Water temperature,2023-02,28,28,1
+South Fork,Streamflow,2023-02,28,28,1
+South Fork,Streamflow,2023-05,31,31,1
+South Fork,Streamflow,2023-06,30,30,1
+South Fork,Streamflow,2026-02,28,28,1
+South Fork,Streamflow,2026-08,31,31,1
+South Fork,Streamflow,2026-11,10,30,0.333333333333333
+Fox Lake,Dissolved oxygen,2023-03,31,31,1
+Fox Lake,Dissolved oxygen,2026-01,25,31,0.806451612903226
+Fox Lake,Dissolved oxygen,2026-11,10,30,0.333333333333333
+South Fork,Nitrate,2023-01,1,31,0.032258064516129
+Great Falls,Nitrate,2023-01,1,31,0.032258064516129
+Great Falls,Specific conductance,2023-01,1,31,0.032258064516129
+Fox Lake,Specific conductance,2023-01,1,31,0.032258064516129
+Great Falls,Streamflow,2023-01,1,31,0.032258064516129
+Fox Lake,Water temperature,2024-03,31,31,1
+Fox Lake,Streamflow,2023-01,1,31,0.032258064516129
+Fox Lake,Streamflow,2026-11,10,30,0.333333333333333
+Great Falls,Dissolved oxygen,2023-01,1,31,0.032258064516129
+Fox Lake,Dissolved oxygen,2023-01,1,31,0.032258064516129
+South Fork,Nitrate,2026-09,3,30,0.1
+Fox Lake,Dissolved oxygen,2025-12,4,31,0.129032258064516
+Fox Lake,Water temperature,2023-01,1,31,0.032258064516129
+South Fork,Dissolved oxygen,2023-01,1,31,0.032258064516129
+South Fork,pH,2023-01,1,31,0.032258064516129
+Great Falls,Water temperature,2023-01,1,31,0.032258064516129
+South Fork,Specific conductance,2023-01,1,31,0.032258064516129
+Great Falls,pH,2023-01,1,31,0.032258064516129
+Fox Lake,Turbidity,2023-01,1,31,0.032258064516129
+Great Falls,Turbidity,2023-01,1,31,0.032258064516129
+South Fork,Water temperature,2023-01,1,31,0.032258064516129
+South Fork,Streamflow,2023-01,1,31,0.032258064516129
+South Fork,Turbidity,2023-01,1,31,0.032258064516129
+Fox Lake,pH,2023-01,1,31,0.032258064516129
