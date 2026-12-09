@@ -1,0 +1,936 @@
+station,parameter,hour,median,p25,p75,events
+Fox Lake,Specific conductance,-12,1.004,0.9862,1.025,211
+Fox Lake,Specific conductance,-11,1.004,0.9828,1.034,211
+Fox Lake,Specific conductance,-10,1.005,0.9825,1.041,211
+Fox Lake,Specific conductance,-9,1.005,0.9789,1.047,211
+Fox Lake,Specific conductance,-8,1.006,0.9805,1.054,211
+Fox Lake,Specific conductance,-7,1.009,0.975,1.057,211
+Fox Lake,Specific conductance,-6,1.008,0.963,1.053,211
+Fox Lake,Specific conductance,-5,1.009,0.9579,1.061,211
+Fox Lake,Specific conductance,-4,1.007,0.9243,1.062,211
+Fox Lake,Specific conductance,-3,1,0.8998,1.073,211
+Fox Lake,Specific conductance,-2,0.9885,0.9043,1.058,211
+Fox Lake,Specific conductance,-1,0.9644,0.7984,1.065,211
+Fox Lake,Specific conductance,0,0.9763,0.6611,1.093,211
+Fox Lake,Specific conductance,1,0.8211,0.5544,1.111,211
+Fox Lake,Specific conductance,2,0.7293,0.482,1.079,209
+Fox Lake,Specific conductance,3,0.7056,0.4573,1.056,208
+Fox Lake,Specific conductance,4,0.6935,0.4447,1.019,209
+Fox Lake,Specific conductance,5,0.6826,0.423,0.9838,207
+Fox Lake,Specific conductance,6,0.6629,0.4266,0.9338,201
+Fox Lake,Specific conductance,7,0.6678,0.4409,0.9194,197
+Fox Lake,Specific conductance,8,0.6777,0.4498,0.8966,192
+Fox Lake,Specific conductance,9,0.6834,0.4691,0.8962,187
+Fox Lake,Specific conductance,10,0.6837,0.4858,0.8978,183
+Fox Lake,Specific conductance,11,0.6958,0.5031,0.9014,180
+Fox Lake,Specific conductance,12,0.6982,0.5112,0.893,177
+Fox Lake,Specific conductance,13,0.7026,0.5094,0.8994,174
+Fox Lake,Specific conductance,14,0.7093,0.513,0.9013,172
+Fox Lake,Specific conductance,15,0.7175,0.5182,0.9057,169
+Fox Lake,Specific conductance,16,0.7272,0.5253,0.9195,169
+Fox Lake,Specific conductance,17,0.7359,0.5333,0.9282,166
+Fox Lake,Specific conductance,18,0.7447,0.5404,0.9314,164
+Fox Lake,Specific conductance,19,0.7521,0.547,0.9485,160
+Fox Lake,Specific conductance,20,0.7599,0.5602,0.9581,160
+Fox Lake,Specific conductance,21,0.7652,0.5682,0.9646,159
+Fox Lake,Specific conductance,22,0.7707,0.5729,0.9757,158
+Fox Lake,Specific conductance,23,0.7779,0.5881,0.9855,158
+Fox Lake,Specific conductance,24,0.7838,0.6,0.9903,158
+Fox Lake,Specific conductance,25,0.7962,0.6102,0.9936,157
+Fox Lake,Specific conductance,26,0.808,0.6123,0.995,155
+Fox Lake,Specific conductance,27,0.8166,0.6171,0.9984,153
+Fox Lake,Specific conductance,28,0.8175,0.619,0.9915,151
+Fox Lake,Specific conductance,29,0.827,0.6191,0.9891,151
+Fox Lake,Specific conductance,30,0.8394,0.6291,0.9909,149
+Fox Lake,Specific conductance,31,0.8491,0.6339,0.991,149
+Fox Lake,Specific conductance,32,0.8542,0.6448,1.008,149
+Fox Lake,Specific conductance,33,0.8575,0.6552,1.009,149
+Fox Lake,Specific conductance,34,0.8604,0.6576,1.026,147
+Fox Lake,Specific conductance,35,0.8632,0.6642,1.03,147
+Fox Lake,Specific conductance,36,0.8679,0.6656,1.033,146
+Fox Lake,Specific conductance,37,0.8715,0.6725,1.036,146
+Fox Lake,Specific conductance,38,0.8761,0.6798,1.045,146
+Fox Lake,Specific conductance,39,0.8756,0.6867,1.057,146
+Fox Lake,Specific conductance,40,0.8758,0.6892,1.061,144
+Fox Lake,Specific conductance,41,0.875,0.6988,1.064,143
+Fox Lake,Specific conductance,42,0.8722,0.7037,1.059,142
+Fox Lake,Specific conductance,43,0.8746,0.7064,1.085,141
+Fox Lake,Specific conductance,44,0.8733,0.7142,1.095,140
+Fox Lake,Specific conductance,45,0.878,0.7188,1.09,140
+Fox Lake,Specific conductance,46,0.8785,0.7205,1.102,136
+Fox Lake,Specific conductance,47,0.8831,0.7209,1.112,136
+Fox Lake,Specific conductance,48,0.887,0.7272,1.116,136
+Fox Lake,Specific conductance,49,0.8857,0.7293,1.112,135
+Fox Lake,Specific conductance,50,0.8883,0.728,1.109,134
+Fox Lake,Specific conductance,51,0.8929,0.7276,1.115,133
+Fox Lake,Specific conductance,52,0.899,0.7292,1.113,132
+Fox Lake,Specific conductance,53,0.9019,0.7423,1.117,132
+Fox Lake,Specific conductance,54,0.9066,0.7382,1.123,132
+Fox Lake,Specific conductance,55,0.9077,0.7335,1.125,131
+Fox Lake,Specific conductance,56,0.9177,0.7378,1.13,129
+Fox Lake,Specific conductance,57,0.9218,0.7431,1.136,127
+Fox Lake,Specific conductance,58,0.9291,0.749,1.141,127
+Fox Lake,Specific conductance,59,0.9291,0.7471,1.139,126
+Fox Lake,Specific conductance,60,0.9287,0.7511,1.143,124
+Fox Lake,Specific conductance,61,0.9321,0.7566,1.147,121
+Fox Lake,Specific conductance,62,0.9298,0.7586,1.144,121
+Fox Lake,Specific conductance,63,0.9346,0.7573,1.147,118
+Fox Lake,Specific conductance,64,0.9412,0.7605,1.148,116
+Fox Lake,Specific conductance,65,0.9444,0.7609,1.156,115
+Fox Lake,Specific conductance,66,0.9461,0.7653,1.15,114
+Fox Lake,Specific conductance,67,0.9422,0.764,1.142,112
+Fox Lake,Specific conductance,68,0.9437,0.7625,1.152,110
+Fox Lake,Specific conductance,69,0.9478,0.779,1.149,107
+Fox Lake,Specific conductance,70,0.9462,0.7858,1.15,107
+Fox Lake,Specific conductance,71,0.9521,0.7883,1.156,106
+Fox Lake,Specific conductance,72,0.9643,0.7912,1.164,103
+Fox Lake,Streamflow,-12,1,0.9404,1.064,224
+Fox Lake,Streamflow,-11,1,0.9341,1.096,224
+Fox Lake,Streamflow,-10,1,0.9339,1.109,224
+Fox Lake,Streamflow,-9,1,0.9351,1.135,224
+Fox Lake,Streamflow,-8,1,0.9385,1.21,224
+Fox Lake,Streamflow,-7,1,0.9337,1.246,224
+Fox Lake,Streamflow,-6,1,0.9339,1.483,224
+Fox Lake,Streamflow,-5,1.007,0.9402,1.906,224
+Fox Lake,Streamflow,-4,1.06,0.9421,2.157,224
+Fox Lake,Streamflow,-3,1.211,1,3.374,224
+Fox Lake,Streamflow,-2,1.808,1.167,6.293,224
+Fox Lake,Streamflow,-1,6.881,2.785,15.15,224
+Fox Lake,Streamflow,0,10.92,4.734,25.14,224
+Fox Lake,Streamflow,1,9.505,3.97,19.91,224
+Fox Lake,Streamflow,2,7.67,3.141,17.62,224
+Fox Lake,Streamflow,3,6.323,2.626,14.36,223
+Fox Lake,Streamflow,4,5.208,2.482,11.9,223
+Fox Lake,Streamflow,5,4.502,2.163,10.1,221
+Fox Lake,Streamflow,6,3.928,1.955,8.675,215
+Fox Lake,Streamflow,7,3.589,1.954,7.614,211
+Fox Lake,Streamflow,8,3.346,1.841,6.862,206
+Fox Lake,Streamflow,9,2.996,1.644,6.292,201
+Fox Lake,Streamflow,10,2.807,1.604,5.886,197
+Fox Lake,Streamflow,11,2.652,1.493,5.402,193
+Fox Lake,Streamflow,12,2.48,1.421,4.87,191
+Fox Lake,Streamflow,13,2.364,1.362,4.54,187
+Fox Lake,Streamflow,14,2.201,1.253,4.333,186
+Fox Lake,Streamflow,15,2.148,1.208,4.153,182
+Fox Lake,Streamflow,16,2.004,1.156,3.836,183
+Fox Lake,Streamflow,17,1.947,1.119,3.505,177
+Fox Lake,Streamflow,18,1.874,1.094,3.323,177
+Fox Lake,Streamflow,19,1.756,1.073,3.175,172
+Fox Lake,Streamflow,20,1.775,1.077,3.063,172
+Fox Lake,Streamflow,21,1.662,1.04,2.929,171
+Fox Lake,Streamflow,22,1.616,1.003,2.745,171
+Fox Lake,Streamflow,23,1.6,1,2.648,169
+Fox Lake,Streamflow,24,1.541,0.9672,2.455,170
+Fox Lake,Streamflow,25,1.47,0.9136,2.377,168
+Fox Lake,Streamflow,26,1.444,0.9209,2.291,167
+Fox Lake,Streamflow,27,1.394,0.9012,2.243,164
+Fox Lake,Streamflow,28,1.341,0.8953,2.188,163
+Fox Lake,Streamflow,29,1.282,0.884,2.078,162
+Fox Lake,Streamflow,30,1.279,0.8448,2.016,161
+Fox Lake,Streamflow,31,1.234,0.8409,1.969,160
+Fox Lake,Streamflow,32,1.221,0.8173,1.928,161
+Fox Lake,Streamflow,33,1.221,0.8011,1.86,159
+Fox Lake,Streamflow,34,1.193,0.7836,1.804,158
+Fox Lake,Streamflow,35,1.182,0.7853,1.744,157
+Fox Lake,Streamflow,36,1.147,0.7621,1.772,157
+Fox Lake,Streamflow,37,1.176,0.7819,1.741,156
+Fox Lake,Streamflow,38,1.149,0.7261,1.626,156
+Fox Lake,Streamflow,39,1.151,0.7284,1.608,154
+Fox Lake,Streamflow,40,1.144,0.7279,1.619,153
+Fox Lake,Streamflow,41,1.131,0.7422,1.593,151
+Fox Lake,Streamflow,42,1.13,0.7269,1.566,151
+Fox Lake,Streamflow,43,1.113,0.7279,1.52,149
+Fox Lake,Streamflow,44,1.101,0.7248,1.521,148
+Fox Lake,Streamflow,45,1.096,0.7288,1.525,147
+Fox Lake,Streamflow,46,1.077,0.6879,1.47,144
+Fox Lake,Streamflow,47,1.071,0.6949,1.465,141
+Fox Lake,Streamflow,48,1.012,0.7051,1.465,141
+Fox Lake,Streamflow,49,1,0.6924,1.464,139
+Fox Lake,Streamflow,50,1,0.6917,1.464,139
+Fox Lake,Streamflow,51,1.007,0.6919,1.445,138
+Fox Lake,Streamflow,52,1,0.6705,1.439,138
+Fox Lake,Streamflow,53,1,0.6587,1.43,137
+Fox Lake,Streamflow,54,1,0.6414,1.392,138
+Fox Lake,Streamflow,55,1,0.6504,1.357,136
+Fox Lake,Streamflow,56,1,0.5969,1.312,135
+Fox Lake,Streamflow,57,1,0.5888,1.306,132
+Fox Lake,Streamflow,58,1,0.5758,1.262,133
+Fox Lake,Streamflow,59,1,0.5729,1.294,131
+Fox Lake,Streamflow,60,1,0.5923,1.34,130
+Fox Lake,Streamflow,61,1,0.6458,1.3,127
+Fox Lake,Streamflow,62,1,0.5992,1.26,127
+Fox Lake,Streamflow,63,1,0.6345,1.26,123
+Fox Lake,Streamflow,64,0.9817,0.5808,1.252,122
+Fox Lake,Streamflow,65,1,0.6117,1.207,120
+Fox Lake,Streamflow,66,0.9757,0.563,1.18,120
+Fox Lake,Streamflow,67,1,0.6419,1.236,117
+Fox Lake,Streamflow,68,0.9842,0.6191,1.22,116
+Fox Lake,Streamflow,69,0.9561,0.643,1.188,112
+Fox Lake,Streamflow,70,0.9395,0.6261,1.169,113
+Fox Lake,Streamflow,71,0.9333,0.6374,1.164,111
+Fox Lake,Streamflow,72,0.931,0.6379,1.142,104
+Fox Lake,Turbidity,-12,1,0.9163,1.138,200
+Fox Lake,Turbidity,-11,1.006,0.909,1.185,200
+Fox Lake,Turbidity,-10,1.014,0.9149,1.185,200
+Fox Lake,Turbidity,-9,1.012,0.9159,1.179,200
+Fox Lake,Turbidity,-8,1,0.9148,1.301,200
+Fox Lake,Turbidity,-7,1.01,0.9064,1.254,200
+Fox Lake,Turbidity,-6,1.027,0.9,1.444,200
+Fox Lake,Turbidity,-5,1.045,0.9091,1.923,200
+Fox Lake,Turbidity,-4,1.099,0.9075,2.508,200
+Fox Lake,Turbidity,-3,1.335,0.9596,3.743,200
+Fox Lake,Turbidity,-2,2.1,1.159,5.541,199
+Fox Lake,Turbidity,-1,5.853,2.261,18.78,199
+Fox Lake,Turbidity,0,10.09,3.289,27.42,199
+Fox Lake,Turbidity,1,7.663,2.519,19.13,199
+Fox Lake,Turbidity,2,6.234,2.229,13.86,198
+Fox Lake,Turbidity,3,5.23,2.136,10.8,197
+Fox Lake,Turbidity,4,4.479,1.975,8.8,197
+Fox Lake,Turbidity,5,4.273,1.9,7.725,195
+Fox Lake,Turbidity,6,3.792,1.875,6.988,189
+Fox Lake,Turbidity,7,3.475,1.744,6.333,185
+Fox Lake,Turbidity,8,3.303,1.69,5.976,179
+Fox Lake,Turbidity,9,3,1.585,5.421,173
+Fox Lake,Turbidity,10,2.829,1.55,5.285,169
+Fox Lake,Turbidity,11,2.82,1.447,4.886,165
+Fox Lake,Turbidity,12,2.619,1.399,4.758,162
+Fox Lake,Turbidity,13,2.53,1.343,4.651,159
+Fox Lake,Turbidity,14,2.449,1.325,4.538,157
+Fox Lake,Turbidity,15,2.35,1.293,4.293,154
+Fox Lake,Turbidity,16,2.326,1.277,4.094,154
+Fox Lake,Turbidity,17,2.25,1.201,3.957,151
+Fox Lake,Turbidity,18,2.147,1.143,3.858,150
+Fox Lake,Turbidity,19,2.134,1.184,3.703,146
+Fox Lake,Turbidity,20,2.084,1.069,3.518,146
+Fox Lake,Turbidity,21,2,1.055,3.359,147
+Fox Lake,Turbidity,22,1.924,1.058,3.153,146
+Fox Lake,Turbidity,23,1.859,1.082,2.95,145
+Fox Lake,Turbidity,24,1.803,1.126,2.821,145
+Fox Lake,Turbidity,25,1.734,1.105,2.788,144
+Fox Lake,Turbidity,26,1.663,1.072,2.823,143
+Fox Lake,Turbidity,27,1.636,0.9532,2.788,141
+Fox Lake,Turbidity,28,1.628,0.945,2.724,138
+Fox Lake,Turbidity,29,1.5,0.9193,2.663,139
+Fox Lake,Turbidity,30,1.533,0.8381,2.543,137
+Fox Lake,Turbidity,31,1.528,0.8547,2.38,137
+Fox Lake,Turbidity,32,1.458,0.8083,2.225,137
+Fox Lake,Turbidity,33,1.417,0.8083,2.283,137
+Fox Lake,Turbidity,34,1.357,0.7808,2.229,135
+Fox Lake,Turbidity,35,1.306,0.7817,2.046,135
+Fox Lake,Turbidity,36,1.306,0.75,2.033,135
+Fox Lake,Turbidity,37,1.278,0.7479,1.988,136
+Fox Lake,Turbidity,38,1.275,0.7294,1.938,136
+Fox Lake,Turbidity,39,1.255,0.7201,1.847,135
+Fox Lake,Turbidity,40,1.263,0.7216,1.812,134
+Fox Lake,Turbidity,41,1.211,0.7166,1.688,133
+Fox Lake,Turbidity,42,1.214,0.681,1.657,132
+Fox Lake,Turbidity,43,1.208,0.6833,1.64,132
+Fox Lake,Turbidity,44,1.207,0.6677,1.597,131
+Fox Lake,Turbidity,45,1.208,0.6673,1.601,131
+Fox Lake,Turbidity,46,1.165,0.6792,1.506,128
+Fox Lake,Turbidity,47,1.125,0.6935,1.529,127
+Fox Lake,Turbidity,48,1.116,0.6474,1.52,127
+Fox Lake,Turbidity,49,1.09,0.655,1.5,126
+Fox Lake,Turbidity,50,1.102,0.6833,1.474,125
+Fox Lake,Turbidity,51,1.111,0.6917,1.461,125
+Fox Lake,Turbidity,52,1.113,0.6885,1.434,124
+Fox Lake,Turbidity,53,1.103,0.6949,1.454,124
+Fox Lake,Turbidity,54,1.085,0.6834,1.441,124
+Fox Lake,Turbidity,55,1.05,0.6976,1.44,123
+Fox Lake,Turbidity,56,1.083,0.6829,1.469,121
+Fox Lake,Turbidity,57,1.083,0.6631,1.415,119
+Fox Lake,Turbidity,58,1.057,0.6494,1.433,119
+Fox Lake,Turbidity,59,1.048,0.6554,1.459,118
+Fox Lake,Turbidity,60,1.08,0.701,1.441,115
+Fox Lake,Turbidity,61,1.075,0.7,1.4,113
+Fox Lake,Turbidity,62,1.056,0.6827,1.429,113
+Fox Lake,Turbidity,63,1.061,0.7008,1.393,110
+Fox Lake,Turbidity,64,1.045,0.7017,1.311,108
+Fox Lake,Turbidity,65,1.026,0.7033,1.262,107
+Fox Lake,Turbidity,66,1,0.6725,1.259,106
+Fox Lake,Turbidity,67,1.022,0.6896,1.25,104
+Fox Lake,Turbidity,68,1.038,0.6924,1.274,102
+Fox Lake,Turbidity,69,1,0.6958,1.255,99
+Fox Lake,Turbidity,70,0.9773,0.6913,1.238,99
+Fox Lake,Turbidity,71,1.005,0.6694,1.215,98
+Fox Lake,Turbidity,72,1,0.68,1.209,95
+Great Falls,Nitrate,-12,1.004,0.9866,1.033,158
+Great Falls,Nitrate,-11,1.007,0.9882,1.037,158
+Great Falls,Nitrate,-10,1.008,0.9834,1.042,158
+Great Falls,Nitrate,-9,1.008,0.9789,1.041,158
+Great Falls,Nitrate,-8,1.005,0.9708,1.047,158
+Great Falls,Nitrate,-7,0.9991,0.9645,1.048,158
+Great Falls,Nitrate,-6,0.9938,0.9532,1.055,157
+Great Falls,Nitrate,-5,0.986,0.9017,1.063,158
+Great Falls,Nitrate,-4,0.9861,0.8539,1.085,154
+Great Falls,Nitrate,-3,0.989,0.8109,1.102,157
+Great Falls,Nitrate,-2,0.947,0.7292,1.105,157
+Great Falls,Nitrate,-1,0.8737,0.7231,1.043,157
+Great Falls,Nitrate,0,0.8766,0.6659,1.001,156
+Great Falls,Nitrate,1,0.8315,0.6152,0.9865,155
+Great Falls,Nitrate,2,0.7881,0.596,0.9655,155
+Great Falls,Nitrate,3,0.7596,0.5773,0.9444,157
+Great Falls,Nitrate,4,0.7614,0.5847,0.9408,157
+Great Falls,Nitrate,5,0.7349,0.5912,0.9208,156
+Great Falls,Nitrate,6,0.7363,0.5772,0.9146,155
+Great Falls,Nitrate,7,0.7363,0.5696,0.904,155
+Great Falls,Nitrate,8,0.7355,0.5738,0.8963,154
+Great Falls,Nitrate,9,0.7386,0.5823,0.8885,155
+Great Falls,Nitrate,10,0.7363,0.5849,0.881,154
+Great Falls,Nitrate,11,0.7281,0.5854,0.8796,152
+Great Falls,Nitrate,12,0.73,0.5942,0.877,151
+Great Falls,Nitrate,13,0.7452,0.605,0.8884,150
+Great Falls,Nitrate,14,0.7475,0.6027,0.8887,149
+Great Falls,Nitrate,15,0.753,0.6113,0.892,149
+Great Falls,Nitrate,16,0.7562,0.6215,0.8861,147
+Great Falls,Nitrate,17,0.762,0.6259,0.8835,146
+Great Falls,Nitrate,18,0.7578,0.6242,0.8853,146
+Great Falls,Nitrate,19,0.7705,0.6218,0.8913,146
+Great Falls,Nitrate,20,0.7775,0.617,0.8963,146
+Great Falls,Nitrate,21,0.7724,0.6239,0.9044,146
+Great Falls,Nitrate,22,0.7775,0.6259,0.8966,141
+Great Falls,Nitrate,23,0.7823,0.6238,0.9048,140
+Great Falls,Nitrate,24,0.7764,0.6282,0.9128,140
+Great Falls,Nitrate,25,0.7699,0.6365,0.92,136
+Great Falls,Nitrate,26,0.7711,0.6332,0.9149,135
+Great Falls,Nitrate,27,0.7754,0.638,0.934,133
+Great Falls,Nitrate,28,0.7743,0.6474,0.9048,129
+Great Falls,Nitrate,29,0.7797,0.6635,0.9324,131
+Great Falls,Nitrate,30,0.787,0.6646,0.9295,129
+Great Falls,Nitrate,31,0.7959,0.675,0.9444,129
+Great Falls,Nitrate,32,0.7891,0.6821,0.9522,126
+Great Falls,Nitrate,33,0.799,0.6875,0.9527,125
+Great Falls,Nitrate,34,0.805,0.7008,0.9564,124
+Great Falls,Nitrate,35,0.8122,0.7068,0.9596,124
+Great Falls,Nitrate,36,0.8212,0.7047,0.9631,125
+Great Falls,Nitrate,37,0.8272,0.7043,0.9609,124
+Great Falls,Nitrate,38,0.8317,0.7124,0.9562,124
+Great Falls,Nitrate,39,0.8409,0.7108,0.9633,124
+Great Falls,Nitrate,40,0.8409,0.7044,0.9686,124
+Great Falls,Nitrate,41,0.8436,0.7069,0.968,121
+Great Falls,Nitrate,42,0.8468,0.707,0.9808,120
+Great Falls,Nitrate,43,0.8491,0.7138,0.9874,120
+Great Falls,Nitrate,44,0.8585,0.7128,0.9945,119
+Great Falls,Nitrate,45,0.8738,0.7181,1,117
+Great Falls,Nitrate,46,0.8766,0.7201,1.006,117
+Great Falls,Nitrate,47,0.8811,0.7224,1.011,115
+Great Falls,Nitrate,48,0.8819,0.728,1.022,115
+Great Falls,Nitrate,49,0.8853,0.7329,1.027,114
+Great Falls,Nitrate,50,0.8899,0.7385,1.036,113
+Great Falls,Nitrate,51,0.8882,0.7438,1.048,113
+Great Falls,Nitrate,52,0.889,0.751,1.056,113
+Great Falls,Nitrate,53,0.8934,0.7581,1.058,113
+Great Falls,Nitrate,54,0.9017,0.7551,1.062,112
+Great Falls,Nitrate,55,0.9019,0.7584,1.065,111
+Great Falls,Nitrate,56,0.8989,0.7663,1.059,109
+Great Falls,Nitrate,57,0.9007,0.7688,1.068,107
+Great Falls,Nitrate,58,0.9035,0.7763,1.072,107
+Great Falls,Nitrate,59,0.9035,0.7816,1.074,107
+Great Falls,Nitrate,60,0.9046,0.7796,1.084,108
+Great Falls,Nitrate,61,0.9132,0.7848,1.085,106
+Great Falls,Nitrate,62,0.9091,0.7878,1.08,105
+Great Falls,Nitrate,63,0.9091,0.7921,1.077,103
+Great Falls,Nitrate,64,0.9144,0.7944,1.082,102
+Great Falls,Nitrate,65,0.9172,0.7937,1.09,100
+Great Falls,Nitrate,66,0.9211,0.7961,1.092,100
+Great Falls,Nitrate,67,0.9264,0.8009,1.108,100
+Great Falls,Nitrate,68,0.9335,0.8057,1.119,99
+Great Falls,Nitrate,69,0.9241,0.8055,1.124,96
+Great Falls,Nitrate,70,0.9211,0.8024,1.108,95
+Great Falls,Nitrate,71,0.9292,0.806,1.101,92
+Great Falls,Nitrate,72,0.937,0.8045,1.103,92
+Great Falls,Specific conductance,-12,1.001,0.9801,1.02,177
+Great Falls,Specific conductance,-11,1,0.9797,1.024,177
+Great Falls,Specific conductance,-10,1.001,0.9793,1.026,177
+Great Falls,Specific conductance,-9,0.9982,0.9682,1.022,177
+Great Falls,Specific conductance,-8,0.9976,0.9531,1.028,177
+Great Falls,Specific conductance,-7,0.9955,0.9452,1.024,177
+Great Falls,Specific conductance,-6,0.9914,0.9324,1.027,177
+Great Falls,Specific conductance,-5,0.9703,0.9033,1.015,176
+Great Falls,Specific conductance,-4,0.9523,0.8618,1.017,176
+Great Falls,Specific conductance,-3,0.9285,0.7887,1.012,176
+Great Falls,Specific conductance,-2,0.9119,0.7626,1.015,176
+Great Falls,Specific conductance,-1,0.9262,0.7213,1.006,176
+Great Falls,Specific conductance,0,0.9218,0.6876,1.013,176
+Great Falls,Specific conductance,1,0.8886,0.6397,1.013,176
+Great Falls,Specific conductance,2,0.8611,0.6001,1.001,176
+Great Falls,Specific conductance,3,0.8414,0.6166,0.9904,176
+Great Falls,Specific conductance,4,0.8313,0.6246,0.9862,176
+Great Falls,Specific conductance,5,0.8171,0.637,0.9922,175
+Great Falls,Specific conductance,6,0.8163,0.6408,0.992,174
+Great Falls,Specific conductance,7,0.8116,0.6377,0.9841,174
+Great Falls,Specific conductance,8,0.8128,0.6514,0.984,173
+Great Falls,Specific conductance,9,0.8069,0.66,0.9789,173
+Great Falls,Specific conductance,10,0.8161,0.6741,0.973,172
+Great Falls,Specific conductance,11,0.8126,0.6765,0.9738,170
+Great Falls,Specific conductance,12,0.8279,0.689,0.9789,169
+Great Falls,Specific conductance,13,0.8402,0.6945,0.9769,168
+Great Falls,Specific conductance,14,0.8465,0.6946,0.9722,167
+Great Falls,Specific conductance,15,0.8538,0.707,0.9703,167
+Great Falls,Specific conductance,16,0.8619,0.7142,0.9725,165
+Great Falls,Specific conductance,17,0.8669,0.7247,0.9793,163
+Great Falls,Specific conductance,18,0.8732,0.7364,0.9833,163
+Great Falls,Specific conductance,19,0.8804,0.7492,0.9946,163
+Great Falls,Specific conductance,20,0.8831,0.7558,0.9966,163
+Great Falls,Specific conductance,21,0.8843,0.7606,1.003,163
+Great Falls,Specific conductance,22,0.8869,0.7639,1.01,159
+Great Falls,Specific conductance,23,0.8907,0.7724,1.015,158
+Great Falls,Specific conductance,24,0.8937,0.7809,1.007,158
+Great Falls,Specific conductance,25,0.8939,0.7825,1.007,154
+Great Falls,Specific conductance,26,0.8981,0.7845,1.012,153
+Great Falls,Specific conductance,27,0.9009,0.7934,1.003,150
+Great Falls,Specific conductance,28,0.9024,0.7951,0.9966,147
+Great Falls,Specific conductance,29,0.9014,0.7976,0.9919,147
+Great Falls,Specific conductance,30,0.8959,0.8007,0.9923,146
+Great Falls,Specific conductance,31,0.9023,0.7943,0.998,146
+Great Falls,Specific conductance,32,0.9077,0.7922,1.001,143
+Great Falls,Specific conductance,33,0.9119,0.7904,1.009,141
+Great Falls,Specific conductance,34,0.9146,0.7915,1.005,141
+Great Falls,Specific conductance,35,0.9152,0.7961,0.9963,141
+Great Falls,Specific conductance,36,0.9148,0.8002,0.9949,140
+Great Falls,Specific conductance,37,0.92,0.8009,1.001,138
+Great Falls,Specific conductance,38,0.9248,0.806,0.9999,138
+Great Falls,Specific conductance,39,0.9273,0.8088,1.001,138
+Great Falls,Specific conductance,40,0.9264,0.8117,1.004,138
+Great Falls,Specific conductance,41,0.9288,0.8149,1.014,135
+Great Falls,Specific conductance,42,0.9287,0.8159,1.014,133
+Great Falls,Specific conductance,43,0.93,0.822,1.009,132
+Great Falls,Specific conductance,44,0.9268,0.8224,1.011,131
+Great Falls,Specific conductance,45,0.9268,0.8208,1.008,129
+Great Falls,Specific conductance,46,0.9301,0.8251,1.017,129
+Great Falls,Specific conductance,47,0.9334,0.8325,1.02,127
+Great Falls,Specific conductance,48,0.9355,0.8368,1.024,126
+Great Falls,Specific conductance,49,0.938,0.8364,1.015,124
+Great Falls,Specific conductance,50,0.9408,0.8379,1.016,123
+Great Falls,Specific conductance,51,0.9408,0.841,1.014,123
+Great Falls,Specific conductance,52,0.9406,0.8451,1.016,123
+Great Falls,Specific conductance,53,0.9415,0.8476,1.018,122
+Great Falls,Specific conductance,54,0.944,0.851,1.022,121
+Great Falls,Specific conductance,55,0.9409,0.8558,1.026,121
+Great Falls,Specific conductance,56,0.9441,0.8576,1.031,120
+Great Falls,Specific conductance,57,0.9441,0.8611,1.034,118
+Great Falls,Specific conductance,58,0.9456,0.8673,1.034,117
+Great Falls,Specific conductance,59,0.9453,0.8644,1.038,117
+Great Falls,Specific conductance,60,0.9453,0.8644,1.039,117
+Great Falls,Specific conductance,61,0.9474,0.865,1.043,115
+Great Falls,Specific conductance,62,0.948,0.8672,1.044,113
+Great Falls,Specific conductance,63,0.9456,0.8526,1.048,110
+Great Falls,Specific conductance,64,0.9427,0.8512,1.051,109
+Great Falls,Specific conductance,65,0.9403,0.8509,1.052,107
+Great Falls,Specific conductance,66,0.943,0.8549,1.049,106
+Great Falls,Specific conductance,67,0.9433,0.8554,1.054,105
+Great Falls,Specific conductance,68,0.939,0.8583,1.062,104
+Great Falls,Specific conductance,69,0.9378,0.8612,1.065,102
+Great Falls,Specific conductance,70,0.9387,0.8636,1.066,101
+Great Falls,Specific conductance,71,0.9471,0.8674,1.071,98
+Great Falls,Specific conductance,72,0.9489,0.8712,1.068,98
+Great Falls,Streamflow,-12,0.9947,0.9356,1.078,186
+Great Falls,Streamflow,-11,0.9978,0.9232,1.112,186
+Great Falls,Streamflow,-10,1,0.9232,1.161,186
+Great Falls,Streamflow,-9,1,0.9386,1.227,186
+Great Falls,Streamflow,-8,1.039,0.9387,1.341,186
+Great Falls,Streamflow,-7,1.107,0.9607,1.551,186
+Great Falls,Streamflow,-6,1.211,0.9755,2.1,186
+Great Falls,Streamflow,-5,1.454,1.004,2.852,186
+Great Falls,Streamflow,-4,2.037,1.171,4.93,186
+Great Falls,Streamflow,-3,3.027,1.599,8.61,186
+Great Falls,Streamflow,-2,5.278,2.278,13.47,186
+Great Falls,Streamflow,-1,8.605,4.607,24.44,186
+Great Falls,Streamflow,0,10.34,5.247,28.01,186
+Great Falls,Streamflow,1,8.523,4.538,23.07,186
+Great Falls,Streamflow,2,7.642,3.806,19.27,186
+Great Falls,Streamflow,3,6.977,3.597,16.04,186
+Great Falls,Streamflow,4,6.062,3.242,13.23,186
+Great Falls,Streamflow,5,5.335,2.92,11.24,184
+Great Falls,Streamflow,6,4.73,2.683,10.1,183
+Great Falls,Streamflow,7,4.093,2.483,8.784,182
+Great Falls,Streamflow,8,3.607,2.289,7.89,181
+Great Falls,Streamflow,9,3.334,2.111,7.085,181
+Great Falls,Streamflow,10,3.075,2.002,6.386,180
+Great Falls,Streamflow,11,2.843,1.847,5.756,177
+Great Falls,Streamflow,12,2.707,1.731,5.293,176
+Great Falls,Streamflow,13,2.54,1.622,5.059,175
+Great Falls,Streamflow,14,2.451,1.519,4.639,174
+Great Falls,Streamflow,15,2.307,1.428,4.336,174
+Great Falls,Streamflow,16,2.216,1.373,4.044,172
+Great Falls,Streamflow,17,2.107,1.288,3.807,170
+Great Falls,Streamflow,18,1.994,1.219,3.522,170
+Great Falls,Streamflow,19,1.904,1.17,3.287,170
+Great Falls,Streamflow,20,1.842,1.143,3.126,170
+Great Falls,Streamflow,21,1.792,1.128,3.031,170
+Great Falls,Streamflow,22,1.745,1.122,2.913,166
+Great Falls,Streamflow,23,1.688,1.091,2.751,165
+Great Falls,Streamflow,24,1.647,1.067,2.633,165
+Great Falls,Streamflow,25,1.619,1.035,2.54,163
+Great Falls,Streamflow,26,1.6,1.039,2.438,162
+Great Falls,Streamflow,27,1.556,1.009,2.325,159
+Great Falls,Streamflow,28,1.54,0.9973,2.255,155
+Great Falls,Streamflow,29,1.511,1.004,2.193,154
+Great Falls,Streamflow,30,1.468,0.984,2.132,153
+Great Falls,Streamflow,31,1.426,0.9467,2.069,153
+Great Falls,Streamflow,32,1.367,0.9312,2.016,150
+Great Falls,Streamflow,33,1.34,0.9178,1.965,148
+Great Falls,Streamflow,34,1.303,0.917,1.903,148
+Great Falls,Streamflow,35,1.278,0.9028,1.852,148
+Great Falls,Streamflow,36,1.261,0.8888,1.802,148
+Great Falls,Streamflow,37,1.245,0.8994,1.761,145
+Great Falls,Streamflow,38,1.235,0.8994,1.724,145
+Great Falls,Streamflow,39,1.216,0.8715,1.774,145
+Great Falls,Streamflow,40,1.22,0.8715,1.715,145
+Great Falls,Streamflow,41,1.205,0.8423,1.659,142
+Great Falls,Streamflow,42,1.174,0.8295,1.65,140
+Great Falls,Streamflow,43,1.158,0.8283,1.602,139
+Great Falls,Streamflow,44,1.16,0.8465,1.583,138
+Great Falls,Streamflow,45,1.148,0.8492,1.578,137
+Great Falls,Streamflow,46,1.135,0.8305,1.569,136
+Great Falls,Streamflow,47,1.138,0.8161,1.581,134
+Great Falls,Streamflow,48,1.136,0.814,1.558,133
+Great Falls,Streamflow,49,1.136,0.8183,1.578,131
+Great Falls,Streamflow,50,1.128,0.8114,1.549,130
+Great Falls,Streamflow,51,1.112,0.8045,1.51,130
+Great Falls,Streamflow,52,1.107,0.7978,1.509,130
+Great Falls,Streamflow,53,1.101,0.7989,1.492,129
+Great Falls,Streamflow,54,1.084,0.7904,1.475,128
+Great Falls,Streamflow,55,1.074,0.7883,1.449,128
+Great Falls,Streamflow,56,1.071,0.7801,1.441,127
+Great Falls,Streamflow,57,1.071,0.792,1.413,125
+Great Falls,Streamflow,58,1.05,0.7791,1.38,125
+Great Falls,Streamflow,59,1.05,0.7791,1.362,125
+Great Falls,Streamflow,60,1.056,0.7746,1.362,125
+Great Falls,Streamflow,61,1.035,0.7636,1.348,123
+Great Falls,Streamflow,62,1.027,0.7628,1.33,121
+Great Falls,Streamflow,63,1.024,0.7662,1.329,118
+Great Falls,Streamflow,64,1.02,0.7628,1.326,117
+Great Falls,Streamflow,65,1.032,0.7559,1.348,114
+Great Falls,Streamflow,66,1.03,0.7542,1.351,113
+Great Falls,Streamflow,67,1.032,0.7542,1.353,113
+Great Falls,Streamflow,68,1.03,0.7482,1.346,112
+Great Falls,Streamflow,69,1.022,0.7542,1.33,109
+Great Falls,Streamflow,70,1.025,0.7542,1.318,108
+Great Falls,Streamflow,71,1.02,0.7522,1.299,105
+Great Falls,Streamflow,72,1.01,0.7468,1.306,104
+Great Falls,Turbidity,-12,0.9795,0.8682,1.124,172
+Great Falls,Turbidity,-11,0.9742,0.8662,1.12,172
+Great Falls,Turbidity,-10,0.9667,0.8548,1.228,172
+Great Falls,Turbidity,-9,1,0.8652,1.494,172
+Great Falls,Turbidity,-8,1.027,0.8505,1.854,172
+Great Falls,Turbidity,-7,1.218,0.8875,2.616,172
+Great Falls,Turbidity,-6,1.51,0.9192,3.88,172
+Great Falls,Turbidity,-5,2.299,1.067,6.948,172
+Great Falls,Turbidity,-4,3.814,1.373,14.74,172
+Great Falls,Turbidity,-3,6.887,1.753,30.08,172
+Great Falls,Turbidity,-2,9.084,2.483,38.28,172
+Great Falls,Turbidity,-1,14.7,3.786,41.6,172
+Great Falls,Turbidity,0,15.44,4.436,47.45,172
+Great Falls,Turbidity,1,15.44,3.984,43.38,172
+Great Falls,Turbidity,2,13.36,4.037,35.16,172
+Great Falls,Turbidity,3,11.13,3.602,30.33,172
+Great Falls,Turbidity,4,9.649,3.51,26.85,172
+Great Falls,Turbidity,5,8.502,3.528,20.52,170
+Great Falls,Turbidity,6,7.833,3.058,17.88,169
+Great Falls,Turbidity,7,6.783,2.829,16.26,169
+Great Falls,Turbidity,8,6.041,2.683,14.86,168
+Great Falls,Turbidity,9,5.451,2.517,13.36,168
+Great Falls,Turbidity,10,5.049,2.334,11.72,166
+Great Falls,Turbidity,11,4.805,2.514,11.19,163
+Great Falls,Turbidity,12,4.546,2.309,9.632,161
+Great Falls,Turbidity,13,4.152,2.003,9.22,161
+Great Falls,Turbidity,14,3.816,2.005,8.358,159
+Great Falls,Turbidity,15,3.546,1.896,7.839,159
+Great Falls,Turbidity,16,3.458,1.75,7.133,157
+Great Falls,Turbidity,17,3.288,1.617,6.57,155
+Great Falls,Turbidity,18,3.058,1.52,6.079,155
+Great Falls,Turbidity,19,2.821,1.418,5.947,154
+Great Falls,Turbidity,20,2.764,1.389,5.664,154
+Great Falls,Turbidity,21,2.75,1.316,5.395,155
+Great Falls,Turbidity,22,2.567,1.278,5.273,151
+Great Falls,Turbidity,23,2.45,1.173,4.955,149
+Great Falls,Turbidity,24,2.517,1.121,4.591,149
+Great Falls,Turbidity,25,2.391,1.17,4.922,145
+Great Falls,Turbidity,26,2.352,1.135,4.598,144
+Great Falls,Turbidity,27,2.306,1.096,4.216,141
+Great Falls,Turbidity,28,2.21,1.083,4.043,138
+Great Falls,Turbidity,29,2.113,1.059,4.017,137
+Great Falls,Turbidity,30,2.087,1.074,3.795,137
+Great Falls,Turbidity,31,1.863,1.003,3.7,136
+Great Falls,Turbidity,32,1.912,0.9863,3.522,134
+Great Falls,Turbidity,33,1.799,0.9727,3.478,132
+Great Falls,Turbidity,34,1.763,0.9554,3.365,133
+Great Falls,Turbidity,35,1.718,0.93,3.154,133
+Great Falls,Turbidity,36,1.69,0.9388,3.033,131
+Great Falls,Turbidity,37,1.651,0.9308,3.11,128
+Great Falls,Turbidity,38,1.583,0.9153,2.717,129
+Great Falls,Turbidity,39,1.5,0.887,2.8,129
+Great Falls,Turbidity,40,1.471,0.8654,2.617,129
+Great Falls,Turbidity,41,1.447,0.8293,2.694,126
+Great Falls,Turbidity,42,1.406,0.8422,2.692,124
+Great Falls,Turbidity,43,1.404,0.8223,2.518,124
+Great Falls,Turbidity,44,1.384,0.8163,2.512,123
+Great Falls,Turbidity,45,1.316,0.7563,2.428,120
+Great Falls,Turbidity,46,1.333,0.7778,2.303,120
+Great Falls,Turbidity,47,1.355,0.7701,2.208,118
+Great Falls,Turbidity,48,1.319,0.7599,2.071,117
+Great Falls,Turbidity,49,1.319,0.7753,2.15,115
+Great Falls,Turbidity,50,1.32,0.7701,2.106,114
+Great Falls,Turbidity,51,1.224,0.7589,2.086,113
+Great Falls,Turbidity,52,1.286,0.7566,2.084,114
+Great Falls,Turbidity,53,1.255,0.73,2.041,112
+Great Falls,Turbidity,54,1.268,0.72,2.049,112
+Great Falls,Turbidity,55,1.264,0.7391,2.123,112
+Great Falls,Turbidity,56,1.225,0.725,2.024,110
+Great Falls,Turbidity,57,1.228,0.7188,1.928,107
+Great Falls,Turbidity,58,1.229,0.7463,1.875,107
+Great Falls,Turbidity,59,1.163,0.7443,1.827,107
+Great Falls,Turbidity,60,1.196,0.7748,1.865,107
+Great Falls,Turbidity,61,1.152,0.7209,1.917,105
+Great Falls,Turbidity,62,1.16,0.7787,1.862,103
+Great Falls,Turbidity,63,1.15,0.7604,1.888,100
+Great Falls,Turbidity,64,1.13,0.7431,1.855,99
+Great Falls,Turbidity,65,1.111,0.728,1.747,98
+Great Falls,Turbidity,66,1.093,0.7025,1.747,98
+Great Falls,Turbidity,67,1.086,0.7333,1.783,97
+Great Falls,Turbidity,68,1.065,0.7201,1.723,96
+Great Falls,Turbidity,69,1.093,0.7149,1.692,95
+Great Falls,Turbidity,70,1.086,0.7262,1.682,95
+Great Falls,Turbidity,71,1.14,0.7361,1.609,93
+Great Falls,Turbidity,72,1.092,0.736,1.594,92
+South Fork,Nitrate,-12,1.003,0.9925,1.019,157
+South Fork,Nitrate,-11,1.003,0.9912,1.019,156
+South Fork,Nitrate,-10,1.003,0.991,1.021,157
+South Fork,Nitrate,-9,1.002,0.9869,1.024,157
+South Fork,Nitrate,-8,1,0.9838,1.03,156
+South Fork,Nitrate,-7,1,0.9801,1.032,155
+South Fork,Nitrate,-6,1,0.9711,1.034,157
+South Fork,Nitrate,-5,0.9976,0.9611,1.034,157
+South Fork,Nitrate,-4,0.9951,0.949,1.036,157
+South Fork,Nitrate,-3,0.9923,0.9025,1.038,157
+South Fork,Nitrate,-2,0.9741,0.863,1.039,156
+South Fork,Nitrate,-1,0.8699,0.7051,0.9731,155
+South Fork,Nitrate,0,0.8411,0.7029,0.9402,149
+South Fork,Nitrate,1,0.8457,0.6123,0.9552,152
+South Fork,Nitrate,2,0.8308,0.538,0.964,156
+South Fork,Nitrate,3,0.8128,0.5,0.9522,151
+South Fork,Nitrate,4,0.815,0.5133,0.9412,149
+South Fork,Nitrate,5,0.7961,0.5176,0.9186,150
+South Fork,Nitrate,6,0.7804,0.5324,0.9147,144
+South Fork,Nitrate,7,0.7673,0.5253,0.9004,141
+South Fork,Nitrate,8,0.7569,0.5242,0.8897,140
+South Fork,Nitrate,9,0.762,0.5339,0.8954,138
+South Fork,Nitrate,10,0.7349,0.5444,0.8844,137
+South Fork,Nitrate,11,0.74,0.5484,0.895,135
+South Fork,Nitrate,12,0.7651,0.5548,0.8909,135
+South Fork,Nitrate,13,0.7679,0.5641,0.8903,134
+South Fork,Nitrate,14,0.7685,0.5723,0.896,134
+South Fork,Nitrate,15,0.7648,0.5773,0.8972,132
+South Fork,Nitrate,16,0.7684,0.5755,0.9018,132
+South Fork,Nitrate,17,0.768,0.585,0.9034,132
+South Fork,Nitrate,18,0.7764,0.6038,0.9108,130
+South Fork,Nitrate,19,0.7776,0.6097,0.9032,129
+South Fork,Nitrate,20,0.783,0.6243,0.9047,127
+South Fork,Nitrate,21,0.7915,0.6322,0.9045,123
+South Fork,Nitrate,22,0.7929,0.6441,0.9008,123
+South Fork,Nitrate,23,0.796,0.6557,0.9007,123
+South Fork,Nitrate,24,0.7993,0.667,0.9076,123
+South Fork,Nitrate,25,0.8017,0.6688,0.9181,123
+South Fork,Nitrate,26,0.8079,0.6836,0.9255,123
+South Fork,Nitrate,27,0.812,0.6908,0.9256,122
+South Fork,Nitrate,28,0.8151,0.6957,0.9337,121
+South Fork,Nitrate,29,0.8183,0.7015,0.9466,120
+South Fork,Nitrate,30,0.8249,0.7135,0.9485,120
+South Fork,Nitrate,31,0.831,0.7223,0.9533,119
+South Fork,Nitrate,32,0.8336,0.7263,0.9588,115
+South Fork,Nitrate,33,0.8381,0.7345,0.9676,114
+South Fork,Nitrate,34,0.8349,0.7413,0.9589,112
+South Fork,Nitrate,35,0.8431,0.7472,0.9646,111
+South Fork,Nitrate,36,0.8536,0.7538,0.971,110
+South Fork,Nitrate,37,0.8634,0.7599,0.9858,109
+South Fork,Nitrate,38,0.8674,0.7673,0.995,109
+South Fork,Nitrate,39,0.8791,0.7748,1.004,109
+South Fork,Nitrate,40,0.8813,0.7802,1.02,107
+South Fork,Nitrate,41,0.8852,0.789,1.028,105
+South Fork,Nitrate,42,0.8867,0.7898,1.027,106
+South Fork,Nitrate,43,0.8886,0.7985,1.022,106
+South Fork,Nitrate,44,0.893,0.8043,1.023,106
+South Fork,Nitrate,45,0.8998,0.8079,1.03,105
+South Fork,Nitrate,46,0.9105,0.8089,1.027,104
+South Fork,Nitrate,47,0.9155,0.8178,1.022,104
+South Fork,Nitrate,48,0.8999,0.8224,1.023,102
+South Fork,Nitrate,49,0.9037,0.8255,1.025,102
+South Fork,Nitrate,50,0.9033,0.8231,1.028,102
+South Fork,Nitrate,51,0.9186,0.8299,1.03,102
+South Fork,Nitrate,52,0.9228,0.8289,1.032,101
+South Fork,Nitrate,53,0.9295,0.8303,1.034,100
+South Fork,Nitrate,54,0.9323,0.8308,1.038,99
+South Fork,Nitrate,55,0.9268,0.8336,1.041,99
+South Fork,Nitrate,56,0.9242,0.8359,1.047,99
+South Fork,Nitrate,57,0.928,0.8454,1.053,98
+South Fork,Nitrate,58,0.9238,0.8461,1.059,96
+South Fork,Nitrate,59,0.9303,0.8516,1.058,94
+South Fork,Nitrate,60,0.936,0.8574,1.062,94
+South Fork,Nitrate,61,0.9384,0.8556,1.069,94
+South Fork,Nitrate,62,0.9428,0.8576,1.071,94
+South Fork,Nitrate,63,0.9496,0.8625,1.079,93
+South Fork,Nitrate,64,0.9587,0.8651,1.083,92
+South Fork,Nitrate,65,0.9599,0.8652,1.087,90
+South Fork,Nitrate,66,0.9634,0.8665,1.092,88
+South Fork,Nitrate,67,0.968,0.8693,1.093,88
+South Fork,Nitrate,68,0.969,0.8681,1.096,87
+South Fork,Nitrate,69,0.974,0.8705,1.1,88
+South Fork,Nitrate,70,0.9758,0.8719,1.104,88
+South Fork,Nitrate,71,0.9751,0.8725,1.107,87
+South Fork,Nitrate,72,0.9769,0.8747,1.108,85
+South Fork,Specific conductance,-12,1.001,0.9953,1.008,179
+South Fork,Specific conductance,-11,1.002,0.995,1.009,179
+South Fork,Specific conductance,-10,1.001,0.9949,1.01,179
+South Fork,Specific conductance,-9,1,0.9922,1.011,179
+South Fork,Specific conductance,-8,1,0.9886,1.012,179
+South Fork,Specific conductance,-7,1,0.985,1.013,179
+South Fork,Specific conductance,-6,1,0.9821,1.013,179
+South Fork,Specific conductance,-5,0.9975,0.9743,1.012,179
+South Fork,Specific conductance,-4,0.994,0.9669,1.014,178
+South Fork,Specific conductance,-3,0.9833,0.9348,1.007,179
+South Fork,Specific conductance,-2,0.9478,0.8672,1,179
+South Fork,Specific conductance,-1,0.866,0.7037,0.9725,178
+South Fork,Specific conductance,0,0.8923,0.739,0.9671,178
+South Fork,Specific conductance,1,0.8934,0.644,0.9717,178
+South Fork,Specific conductance,2,0.8633,0.6314,0.9795,177
+South Fork,Specific conductance,3,0.8412,0.6176,0.975,173
+South Fork,Specific conductance,4,0.8435,0.6204,0.9711,170
+South Fork,Specific conductance,5,0.8601,0.6115,0.9728,170
+South Fork,Specific conductance,6,0.8549,0.638,0.9642,164
+South Fork,Specific conductance,7,0.8361,0.6526,0.9707,162
+South Fork,Specific conductance,8,0.8298,0.6689,0.9682,160
+South Fork,Specific conductance,9,0.8294,0.6655,0.9701,158
+South Fork,Specific conductance,10,0.8354,0.6757,0.9725,157
+South Fork,Specific conductance,11,0.8303,0.6886,0.9694,156
+South Fork,Specific conductance,12,0.8347,0.7024,0.9732,156
+South Fork,Specific conductance,13,0.8402,0.7036,0.9795,155
+South Fork,Specific conductance,14,0.8463,0.7133,0.9811,155
+South Fork,Specific conductance,15,0.8548,0.7195,0.9812,152
+South Fork,Specific conductance,16,0.8528,0.7269,0.9806,152
+South Fork,Specific conductance,17,0.8506,0.736,0.9891,152
+South Fork,Specific conductance,18,0.862,0.7421,0.9908,150
+South Fork,Specific conductance,19,0.8637,0.7479,0.9922,148
+South Fork,Specific conductance,20,0.8657,0.7586,0.9917,146
+South Fork,Specific conductance,21,0.8711,0.7682,0.9964,143
+South Fork,Specific conductance,22,0.8769,0.777,0.9964,143
+South Fork,Specific conductance,23,0.8832,0.7854,0.9979,142
+South Fork,Specific conductance,24,0.8878,0.7959,1,142
+South Fork,Specific conductance,25,0.89,0.7995,1,141
+South Fork,Specific conductance,26,0.8959,0.8016,1.002,140
+South Fork,Specific conductance,27,0.902,0.8103,1.007,138
+South Fork,Specific conductance,28,0.9025,0.8177,1.007,137
+South Fork,Specific conductance,29,0.9088,0.8249,1.008,136
+South Fork,Specific conductance,30,0.9142,0.8332,1.014,136
+South Fork,Specific conductance,31,0.9146,0.8396,1.011,135
+South Fork,Specific conductance,32,0.9177,0.8393,1.012,132
+South Fork,Specific conductance,33,0.9233,0.8431,1.026,129
+South Fork,Specific conductance,34,0.9284,0.8455,1.029,127
+South Fork,Specific conductance,35,0.9307,0.8508,1.034,126
+South Fork,Specific conductance,36,0.9349,0.8564,1.037,125
+South Fork,Specific conductance,37,0.9367,0.8605,1.035,124
+South Fork,Specific conductance,38,0.9355,0.8643,1.038,124
+South Fork,Specific conductance,39,0.9393,0.8691,1.036,124
+South Fork,Specific conductance,40,0.9406,0.8722,1.034,122
+South Fork,Specific conductance,41,0.9503,0.8738,1.034,121
+South Fork,Specific conductance,42,0.9512,0.8774,1.037,121
+South Fork,Specific conductance,43,0.9471,0.8812,1.036,122
+South Fork,Specific conductance,44,0.9536,0.884,1.036,122
+South Fork,Specific conductance,45,0.9622,0.8873,1.041,120
+South Fork,Specific conductance,46,0.9626,0.8896,1.04,117
+South Fork,Specific conductance,47,0.9686,0.8942,1.044,117
+South Fork,Specific conductance,48,0.9674,0.8959,1.046,115
+South Fork,Specific conductance,49,0.9686,0.901,1.048,116
+South Fork,Specific conductance,50,0.9716,0.9045,1.048,116
+South Fork,Specific conductance,51,0.9696,0.9052,1.048,116
+South Fork,Specific conductance,52,0.9698,0.9071,1.047,115
+South Fork,Specific conductance,53,0.9715,0.9102,1.042,115
+South Fork,Specific conductance,54,0.9718,0.9105,1.042,114
+South Fork,Specific conductance,55,0.9732,0.9137,1.042,114
+South Fork,Specific conductance,56,0.9768,0.9147,1.042,114
+South Fork,Specific conductance,57,0.9805,0.9134,1.047,112
+South Fork,Specific conductance,58,0.9815,0.9152,1.053,108
+South Fork,Specific conductance,59,0.9816,0.9158,1.054,107
+South Fork,Specific conductance,60,0.9809,0.9182,1.056,107
+South Fork,Specific conductance,61,0.9846,0.9192,1.058,108
+South Fork,Specific conductance,62,0.9866,0.9194,1.061,108
+South Fork,Specific conductance,63,0.9884,0.9251,1.062,107
+South Fork,Specific conductance,64,0.9865,0.9245,1.061,106
+South Fork,Specific conductance,65,0.9895,0.9253,1.063,104
+South Fork,Specific conductance,66,0.9911,0.9238,1.062,101
+South Fork,Specific conductance,67,0.9911,0.9257,1.063,101
+South Fork,Specific conductance,68,0.991,0.9261,1.067,100
+South Fork,Specific conductance,69,0.9942,0.9272,1.068,101
+South Fork,Specific conductance,70,0.9938,0.9279,1.067,101
+South Fork,Specific conductance,71,0.9925,0.9309,1.067,100
+South Fork,Specific conductance,72,0.995,0.9348,1.066,98
+South Fork,Streamflow,-12,1,0.9878,1.042,195
+South Fork,Streamflow,-11,1,0.9741,1.065,195
+South Fork,Streamflow,-10,1,0.9968,1.095,195
+South Fork,Streamflow,-9,1,0.9929,1.133,195
+South Fork,Streamflow,-8,1,0.9808,1.216,195
+South Fork,Streamflow,-7,1.02,1,1.298,195
+South Fork,Streamflow,-6,1.074,1,1.394,195
+South Fork,Streamflow,-5,1.111,1,1.75,195
+South Fork,Streamflow,-4,1.25,1,2.179,195
+South Fork,Streamflow,-3,1.728,1.119,3.275,195
+South Fork,Streamflow,-2,2.696,1.552,5.763,195
+South Fork,Streamflow,-1,5.051,2.559,13.2,195
+South Fork,Streamflow,0,9.396,3.659,25.74,195
+South Fork,Streamflow,1,6.425,2.794,13.87,195
+South Fork,Streamflow,2,4.667,2.375,10.39,194
+South Fork,Streamflow,3,4.068,2.123,7.73,190
+South Fork,Streamflow,4,3.335,1.841,6.357,187
+South Fork,Streamflow,5,2.773,1.686,5.034,187
+South Fork,Streamflow,6,2.493,1.579,4.352,181
+South Fork,Streamflow,7,2.284,1.486,3.762,179
+South Fork,Streamflow,8,2.081,1.406,3.287,177
+South Fork,Streamflow,9,1.897,1.383,2.971,175
+South Fork,Streamflow,10,1.802,1.338,2.721,173
+South Fork,Streamflow,11,1.712,1.287,2.536,172
+South Fork,Streamflow,12,1.665,1.228,2.393,171
+South Fork,Streamflow,13,1.562,1.184,2.206,169
+South Fork,Streamflow,14,1.483,1.16,2.103,169
+South Fork,Streamflow,15,1.447,1.12,1.968,167
+South Fork,Streamflow,16,1.384,1.111,1.895,166
+South Fork,Streamflow,17,1.343,1.1,1.816,166
+South Fork,Streamflow,18,1.316,1.078,1.726,164
+South Fork,Streamflow,19,1.304,1.021,1.666,162
+South Fork,Streamflow,20,1.286,1.013,1.636,160
+South Fork,Streamflow,21,1.261,1,1.602,157
+South Fork,Streamflow,22,1.211,1,1.569,157
+South Fork,Streamflow,23,1.2,0.9958,1.52,156
+South Fork,Streamflow,24,1.189,1,1.47,156
+South Fork,Streamflow,25,1.171,0.9854,1.458,155
+South Fork,Streamflow,26,1.158,0.9784,1.436,153
+South Fork,Streamflow,27,1.14,0.9937,1.424,151
+South Fork,Streamflow,28,1.132,0.9769,1.381,150
+South Fork,Streamflow,29,1.13,0.9407,1.362,149
+South Fork,Streamflow,30,1.1,0.9308,1.342,149
+South Fork,Streamflow,31,1.082,0.9206,1.312,148
+South Fork,Streamflow,32,1.082,0.9216,1.303,144
+South Fork,Streamflow,33,1.079,0.9145,1.3,142
+South Fork,Streamflow,34,1.063,0.9091,1.274,140
+South Fork,Streamflow,35,1.049,0.8937,1.264,139
+South Fork,Streamflow,36,1.035,0.8898,1.25,138
+South Fork,Streamflow,37,1.011,0.8901,1.226,137
+South Fork,Streamflow,38,1.01,0.8772,1.226,137
+South Fork,Streamflow,39,1.011,0.8689,1.21,137
+South Fork,Streamflow,40,1,0.8655,1.18,135
+South Fork,Streamflow,41,1,0.8638,1.191,134
+South Fork,Streamflow,42,1,0.8489,1.158,134
+South Fork,Streamflow,43,1,0.8402,1.162,134
+South Fork,Streamflow,44,1,0.8336,1.16,134
+South Fork,Streamflow,45,1,0.8187,1.153,132
+South Fork,Streamflow,46,1,0.8247,1.15,130
+South Fork,Streamflow,47,1,0.8283,1.156,130
+South Fork,Streamflow,48,1,0.8283,1.15,128
+South Fork,Streamflow,49,1,0.8281,1.16,128
+South Fork,Streamflow,50,1,0.8205,1.132,128
+South Fork,Streamflow,51,1,0.8032,1.118,128
+South Fork,Streamflow,52,0.9924,0.8,1.116,127
+South Fork,Streamflow,53,0.994,0.7991,1.117,126
+South Fork,Streamflow,54,0.9836,0.7987,1.118,125
+South Fork,Streamflow,55,0.9556,0.7907,1.118,125
+South Fork,Streamflow,56,0.9623,0.7907,1.109,125
+South Fork,Streamflow,57,0.9395,0.7947,1.095,123
+South Fork,Streamflow,58,0.9385,0.7907,1.103,121
+South Fork,Streamflow,59,0.941,0.7819,1.09,118
+South Fork,Streamflow,60,0.9502,0.764,1.09,118
+South Fork,Streamflow,61,0.9382,0.7881,1.091,118
+South Fork,Streamflow,62,0.9426,0.7683,1.093,118
+South Fork,Streamflow,63,0.9482,0.7622,1.091,117
+South Fork,Streamflow,64,0.9481,0.7851,1.092,116
+South Fork,Streamflow,65,0.9296,0.7881,1.085,114
+South Fork,Streamflow,66,0.9444,0.789,1.085,111
+South Fork,Streamflow,67,0.9231,0.7855,1.085,111
+South Fork,Streamflow,68,0.9213,0.7872,1.089,111
+South Fork,Streamflow,69,0.9231,0.7715,1.108,111
+South Fork,Streamflow,70,0.9231,0.7645,1.093,111
+South Fork,Streamflow,71,0.9181,0.7495,1.085,110
+South Fork,Streamflow,72,0.9091,0.7443,1.115,109
+South Fork,Turbidity,-12,1.021,0.9071,1.169,173
+South Fork,Turbidity,-11,1.009,0.8714,1.158,173
+South Fork,Turbidity,-10,1.01,0.8684,1.181,173
+South Fork,Turbidity,-9,0.9891,0.8562,1.158,173
+South Fork,Turbidity,-8,1,0.8472,1.247,173
+South Fork,Turbidity,-7,1.029,0.8377,1.294,173
+South Fork,Turbidity,-6,1.03,0.8478,1.4,173
+South Fork,Turbidity,-5,1.076,0.8684,1.673,173
+South Fork,Turbidity,-4,1.151,0.9439,2.041,172
+South Fork,Turbidity,-3,1.626,1.049,3.815,174
+South Fork,Turbidity,-2,3.41,1.318,8.566,174
+South Fork,Turbidity,-1,5.792,1.988,19.71,174
+South Fork,Turbidity,0,9.639,3.155,32.2,172
+South Fork,Turbidity,1,6.764,2.582,25.88,172
+South Fork,Turbidity,2,6.343,2.244,20.48,173
+South Fork,Turbidity,3,6.002,2.222,18.95,169
+South Fork,Turbidity,4,4.939,2.058,15.77,165
+South Fork,Turbidity,5,4.707,2.037,12.61,165
+South Fork,Turbidity,6,4.404,1.903,11.29,159
+South Fork,Turbidity,7,4.227,1.789,10.12,157
+South Fork,Turbidity,8,4,1.775,9.441,155
+South Fork,Turbidity,9,3.776,1.717,8.265,153
+South Fork,Turbidity,10,3.6,1.679,7.667,152
+South Fork,Turbidity,11,3.5,1.663,7.373,151
+South Fork,Turbidity,12,3.257,1.622,6.766,150
+South Fork,Turbidity,13,3.064,1.556,6.399,148
+South Fork,Turbidity,14,2.985,1.445,5.905,148
+South Fork,Turbidity,15,2.875,1.52,5.401,144
+South Fork,Turbidity,16,2.656,1.417,5.06,145
+South Fork,Turbidity,17,2.551,1.409,4.643,145
+South Fork,Turbidity,18,2.536,1.271,4.438,144
+South Fork,Turbidity,19,2.36,1.192,4.518,141
+South Fork,Turbidity,20,2.379,1.138,3.871,140
+South Fork,Turbidity,21,2.217,1.152,3.781,137
+South Fork,Turbidity,22,2.197,1.1,3.587,137
+South Fork,Turbidity,23,2.067,1.122,3.385,136
+South Fork,Turbidity,24,2.111,1.135,3.323,136
+South Fork,Turbidity,25,2.018,1.052,3.043,134
+South Fork,Turbidity,26,1.931,1.09,3.011,133
+South Fork,Turbidity,27,1.819,1.059,2.868,131
+South Fork,Turbidity,28,1.788,1.042,2.783,130
+South Fork,Turbidity,29,1.669,1.029,2.719,129
+South Fork,Turbidity,30,1.581,1.014,2.64,129
+South Fork,Turbidity,31,1.646,1.068,2.677,128
+South Fork,Turbidity,32,1.557,1.043,2.565,124
+South Fork,Turbidity,33,1.577,1,2.451,121
+South Fork,Turbidity,34,1.521,0.9718,2.376,119
+South Fork,Turbidity,35,1.405,0.9684,2.304,118
+South Fork,Turbidity,36,1.453,0.893,2.237,116
+South Fork,Turbidity,37,1.41,0.8684,2.106,116
+South Fork,Turbidity,38,1.323,0.8793,2.08,116
+South Fork,Turbidity,39,1.278,0.8542,1.954,117
+South Fork,Turbidity,40,1.245,0.853,1.896,116
+South Fork,Turbidity,41,1.12,0.8325,1.84,114
+South Fork,Turbidity,42,1.103,0.7976,1.699,114
+South Fork,Turbidity,43,1.086,0.7986,1.726,115
+South Fork,Turbidity,44,1.115,0.7958,1.549,115
+South Fork,Turbidity,45,1.125,0.8133,1.5,113
+South Fork,Turbidity,46,1.138,0.813,1.518,111
+South Fork,Turbidity,47,1.106,0.809,1.48,111
+South Fork,Turbidity,48,1.142,0.7778,1.509,109
+South Fork,Turbidity,49,1.131,0.7733,1.5,109
+South Fork,Turbidity,50,1.09,0.7432,1.454,109
+South Fork,Turbidity,51,1.086,0.7679,1.525,109
+South Fork,Turbidity,52,1.071,0.7193,1.48,108
+South Fork,Turbidity,53,1.058,0.6964,1.529,109
+South Fork,Turbidity,54,1.042,0.6952,1.471,108
+South Fork,Turbidity,55,1.064,0.6791,1.496,108
+South Fork,Turbidity,56,1.04,0.6636,1.51,108
+South Fork,Turbidity,57,1.055,0.6581,1.559,106
+South Fork,Turbidity,58,1.031,0.6493,1.573,104
+South Fork,Turbidity,59,1.039,0.7014,1.544,101
+South Fork,Turbidity,60,1.056,0.6161,1.484,101
+South Fork,Turbidity,61,0.9974,0.6437,1.472,102
+South Fork,Turbidity,62,0.9567,0.6547,1.404,102
+South Fork,Turbidity,63,0.9717,0.6472,1.374,102
+South Fork,Turbidity,64,0.9135,0.6786,1.387,101
+South Fork,Turbidity,65,0.9306,0.6955,1.297,99
+South Fork,Turbidity,66,0.9573,0.6719,1.325,96
+South Fork,Turbidity,67,0.9816,0.6797,1.323,96
+South Fork,Turbidity,68,1.013,0.6838,1.365,95
+South Fork,Turbidity,69,1,0.6702,1.333,96
+South Fork,Turbidity,70,0.9805,0.675,1.316,96
+South Fork,Turbidity,71,0.9874,0.6588,1.272,96
+South Fork,Turbidity,72,1,0.6425,1.337,94

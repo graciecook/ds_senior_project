@@ -1,0 +1,12 @@
+{
+  "name": "difficult-run-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "observable preview",
+    "build": "observable build"
+  },
+  "dependencies": {
+    "@observablehq/framework": "latest"
+  }
+}

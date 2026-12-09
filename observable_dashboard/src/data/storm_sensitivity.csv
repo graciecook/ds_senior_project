@@ -1,0 +1,13 @@
+station,rise_ratio,percentile,events,per_year
+Fox Lake,1.5,p90,224,63.1
+Fox Lake,1.5,p95,167,47
+Fox Lake,2,p90,210,59.1
+Fox Lake,2,p95,162,45.6
+South Fork,1.5,p90,195,54.1
+South Fork,1.5,p95,162,45
+South Fork,2,p90,183,50.8
+South Fork,2,p95,158,43.9
+Great Falls,1.5,p90,186,49.5
+Great Falls,1.5,p95,144,38.3
+Great Falls,2,p90,172,45.8
+Great Falls,2,p95,137,36.5
