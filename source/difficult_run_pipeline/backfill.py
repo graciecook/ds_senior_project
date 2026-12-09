@@ -3,7 +3,11 @@
 import argparse
 from datetime import date
 
-from difficult_run_pipeline.pipeline import parse_date, run_pipeline
+from difficult_run_pipeline.pipeline import (
+    parse_date,
+    run_pipeline,
+    select_sources,
+)
 
 
 def first_day_of_next_month(value):
@@ -38,13 +42,24 @@ def run_monthly_backfill(
     end_date,
     bigquery_project_id,
     dry_run=False,
+    parameter_codes=None,
 ):
-    """Run each monthly window in order, stopping on the first failure."""
+    """Run each monthly window in order, stopping on the first failure.
+
+    ``parameter_codes`` limits the backfill to those parameters, e.g. to
+    add a newly configured parameter without reloading the others.
+    """
     windows = monthly_windows(start_date, end_date)
+    select_sources(parameter_codes)  # fail fast on an unknown code
+    scope = (
+        f" for parameter(s) {', '.join(parameter_codes)}"
+        if parameter_codes
+        else ""
+    )
 
     print(
         f"Backfill plan: {len(windows)} monthly window(s) "
-        f"from {start_date} through {end_date}."
+        f"from {start_date} through {end_date}{scope}."
     )
 
     completed_windows = []
@@ -65,6 +80,7 @@ def run_monthly_backfill(
             start_date=window_start.isoformat(),
             end_date=window_end.isoformat(),
             bigquery_project_id=bigquery_project_id,
+            parameter_codes=parameter_codes,
         )
         completed_windows.append(
             {
@@ -116,6 +132,15 @@ def main():
         action="store_true",
         help="Print the monthly windows without extracting or loading data.",
     )
+    parser.add_argument(
+        "--parameter-code",
+        action="append",
+        dest="parameter_codes",
+        help=(
+            "Only backfill sources with this USGS parameter code "
+            "(repeatable). Omit to backfill every configured source."
+        ),
+    )
 
     arguments = parser.parse_args()
 
@@ -125,6 +150,7 @@ def main():
             end_date=arguments.end_date,
             bigquery_project_id=arguments.bigquery_project_id,
             dry_run=arguments.dry_run,
+            parameter_codes=arguments.parameter_codes,
         )
     except ValueError as error:
         parser.error(str(error))

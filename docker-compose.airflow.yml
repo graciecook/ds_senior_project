@@ -1,0 +1,30 @@
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: airflow/Dockerfile
+    image: difficult-run-airflow:3.4.0
+    command: standalone
+    restart: unless-stopped
+    environment:
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__SCHEDULER__CATCHUP_BY_DEFAULT: "false"
+      CLOUDSDK_CONFIG: /opt/airflow/gcloud
+      DIFFICULT_RUN_BIGQUERY_PROJECT_ID: difficult-run-water-quality
+      DIFFICULT_RUN_DASHBOARD_DATA_DIR: /opt/airflow/dashboard_data
+      PYTHONUNBUFFERED: "1"
+      USGS_API_KEY: ${USGS_API_KEY:?USGS_API_KEY must be set in .env}
+    ports:
+      - "8080:8080"
+    volumes:
+      - airflow_metadata:/opt/airflow
+      - ./dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./data:/opt/airflow/data
+      # Only the dashboard's live-data folder is writable from the container.
+      - ./observable_dashboard/src/data/live:/opt/airflow/dashboard_data
+      - ${HOME}/.config/gcloud-difficult-run:/opt/airflow/gcloud:ro
+
+volumes:
+  airflow_metadata:

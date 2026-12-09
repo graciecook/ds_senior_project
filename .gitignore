@@ -10,3 +10,12 @@ data/raw/
 outputs/
 *.docx
 data/processed/usgs_measurements_*.csv
+airflow/logs/
+
+# Shiny app data cache (rebuilt by shiny_app/prepare_data.R)
+shiny_app/data/
+
+# Observable dashboard: installed packages, build output and caches
+observable_dashboard/node_modules/
+observable_dashboard/dist/
+observable_dashboard/src/.observablehq/cache/

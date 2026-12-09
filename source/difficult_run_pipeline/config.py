@@ -47,6 +47,13 @@ WATER_PARAMETERS = [
         "name": "turbidity",
         "parameter_code": "63680",
     },
+    {
+        # Nitrate plus nitrite, in situ, mg/L as N. Fox Lake (01645704)
+        # has no nitrate sensor, so only the stations listed here are used.
+        "name": "nitrate_plus_nitrite",
+        "parameter_code": "99133",
+        "station_ids": ["01645762", "01646000"],
+    },
 ]
 
 
@@ -76,6 +83,11 @@ def build_usgs_sources():
 
     for station in WATER_STATIONS:
         for parameter in WATER_PARAMETERS:
+            # A parameter without "station_ids" is measured at every station.
+            station_ids = parameter.get("station_ids")
+            if station_ids is not None and station["station_id"] not in station_ids:
+                continue
+
             sources.append(
                 {
                     "name": (

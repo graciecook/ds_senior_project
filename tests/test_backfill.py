@@ -66,11 +66,13 @@ class RunMonthlyBackfillTests(unittest.TestCase):
                     start_date="2023-02-01",
                     end_date="2023-03-01",
                     bigquery_project_id="test-project",
+                    parameter_codes=None,
                 ),
                 call(
                     start_date="2023-03-01",
                     end_date="2023-04-01",
                     bigquery_project_id="test-project",
+                    parameter_codes=None,
                 ),
             ],
         )
@@ -101,6 +103,38 @@ class RunMonthlyBackfillTests(unittest.TestCase):
             )
 
         self.assertEqual(mock_run_pipeline.call_count, 1)
+
+    @patch("difficult_run_pipeline.backfill.run_pipeline")
+    def test_passes_parameter_filter_to_each_window(self, mock_run_pipeline):
+        mock_run_pipeline.return_value = (Path("nitrate.csv"), 50)
+
+        run_monthly_backfill(
+            start_date=date(2023, 2, 1),
+            end_date=date(2023, 4, 1),
+            bigquery_project_id="test-project",
+            parameter_codes=["99133"],
+        )
+
+        self.assertEqual(mock_run_pipeline.call_count, 2)
+        for window_call in mock_run_pipeline.call_args_list:
+            self.assertEqual(
+                window_call.kwargs["parameter_codes"],
+                ["99133"],
+            )
+
+    @patch("difficult_run_pipeline.backfill.run_pipeline")
+    def test_unknown_parameter_fails_before_any_window(
+        self, mock_run_pipeline
+    ):
+        with self.assertRaisesRegex(ValueError, "not configured"):
+            run_monthly_backfill(
+                start_date=date(2023, 2, 1),
+                end_date=date(2023, 4, 1),
+                bigquery_project_id="test-project",
+                parameter_codes=["00000"],
+            )
+
+        mock_run_pipeline.assert_not_called()
 
 
 if __name__ == "__main__":
