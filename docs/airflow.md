@@ -13,7 +13,7 @@ image and Dag to an always-on Airflow environment for continuous operation.
 ## Daily workflow
 
 The `difficult_run_daily` Dag runs at 12:00 UTC (7 AM Eastern in winter) and
-has three tasks:
+has four tasks:
 
 1. `load_recent_observations` runs the existing package pipeline for the three
    previous days plus the run day so far (`recent_window` in `pipeline.py`).
@@ -28,12 +28,54 @@ has three tasks:
    latest 10 days, each source's freshness and the pipeline's health (run
    log, corrections, approval status, 30-day completeness) to
    `observable_dashboard/src/data/live/`, which feeds the dashboard's Current
-   conditions and Data health pages. A running dashboard preview shows the new data on reload; a
-   built copy of the site needs a rebuild.
+   conditions and Data health pages. A running dashboard preview shows the new data on reload.
+4. `publish_dashboard` runs only after the export succeeds. It commits the
+   three live files to `main` on GitHub as one commit (skipping any file
+   GitHub already has, and committing nothing if none changed). That commit
+   starts the **Publish dashboard** GitHub Actions workflow, which rebuilds
+   the site and deploys it to GitHub Pages at
+   https://graciecook.github.io/ds_senior_project/ within a few minutes.
 
 The load task can retry three times with exponential delays. Only one Dag run
 may be active at a time, and `catchup=False` prevents Airflow from recreating
 the already completed historical backfill.
+
+## Publishing the public dashboard
+
+`publish_dashboard` uses GitHub's API with its own token, because the
+container has no access to the host's GitHub login. Create the token once:
+
+1. On GitHub, open **Settings → Developer settings → Personal access tokens →
+   Fine-grained tokens → Generate new token**.
+2. Name it (for example, "Difficult Run daily publish") and choose an
+   expiration date after the last day the dashboard must stay current.
+3. Under **Repository access**, choose **Only select repositories** and pick
+   `ds_senior_project`.
+4. Under **Permissions → Repository permissions**, set **Contents** to
+   **Read and write**. Leave everything else at No access.
+5. Generate the token and add it to the ignored `.env` file in the
+   repository root:
+
+   ```
+   DIFFICULT_RUN_GITHUB_TOKEN=<the token>
+   ```
+
+6. Recreate the container so it reads the new value:
+
+   ```bash
+   docker compose -f docker-compose.airflow.yml up --build -d
+   ```
+
+Without a token, everything else still runs and only `publish_dashboard`
+fails. When the token expires the task fails with a message saying so;
+create a new one and repeat steps 5 and 6.
+
+The publish task commits to GitHub, not to this working copy, so the local
+`main` falls behind by one data commit each day. Airflow also rewrites the
+same live files locally, so Git shows them as modified. Pull with
+`git pull --autostash`, or discard the local copies first with
+`git restore observable_dashboard/src/data/live`; the pulled versions are
+the same data.
 
 ## Local environment
 

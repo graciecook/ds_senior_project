@@ -13,6 +13,12 @@ services:
       CLOUDSDK_CONFIG: /opt/airflow/gcloud
       DIFFICULT_RUN_BIGQUERY_PROJECT_ID: difficult-run-water-quality
       DIFFICULT_RUN_DASHBOARD_DATA_DIR: /opt/airflow/dashboard_data
+      # The publish task commits the live files here; GitHub then rebuilds the site.
+      DIFFICULT_RUN_GITHUB_REPO: graciecook/ds_senior_project
+      DIFFICULT_RUN_GITHUB_BRANCH: main
+      # Fine-grained token (this repo only, Contents: read and write) from .env.
+      # Optional so Airflow still starts without it; only the publish task fails.
+      DIFFICULT_RUN_GITHUB_TOKEN: ${DIFFICULT_RUN_GITHUB_TOKEN:-}
       PYTHONUNBUFFERED: "1"
       USGS_API_KEY: ${USGS_API_KEY:?USGS_API_KEY must be set in .env}
     ports:

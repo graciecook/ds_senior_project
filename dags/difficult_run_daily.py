@@ -8,11 +8,14 @@ from airflow.sdk import dag, get_current_context, task
 from difficult_run_pipeline.latest_conditions import export_latest_conditions
 from difficult_run_pipeline.monitoring import check_recent_window
 from difficult_run_pipeline.pipeline_health import export_pipeline_health
+from difficult_run_pipeline.publish import publish_dashboard_data
 from difficult_run_pipeline.pipeline import recent_window, run_pipeline
 
 
 BIGQUERY_PROJECT_ID = os.getenv("DIFFICULT_RUN_BIGQUERY_PROJECT_ID")
 DASHBOARD_DATA_DIR = os.getenv("DIFFICULT_RUN_DASHBOARD_DATA_DIR")
+GITHUB_REPO = os.getenv("DIFFICULT_RUN_GITHUB_REPO")
+GITHUB_BRANCH = os.getenv("DIFFICULT_RUN_GITHUB_BRANCH", "main")
 LOOKBACK_DAYS = 3
 
 
@@ -20,7 +23,7 @@ LOOKBACK_DAYS = 3
     dag_id="difficult_run_daily",
     description=(
         "Load recent USGS observations, verify all configured sources, "
-        "and refresh the dashboard's current-conditions data."
+        "refresh the dashboard's current-conditions data, and publish it."
     ),
     schedule="0 12 * * *",
     start_date=datetime(2026, 11, 11, tzinfo=timezone.utc),
@@ -29,7 +32,7 @@ LOOKBACK_DAYS = 3
     tags=["difficult-run", "usgs", "bigquery"],
 )
 def difficult_run_daily():
-    """Define the daily load, post-load quality check, and dashboard export."""
+    """Define the daily load, quality check, dashboard export and publish."""
 
     @task(
         task_id="load_recent_observations",
@@ -116,7 +119,34 @@ def difficult_run_daily():
             "stale_or_missing": result["stale_or_missing"],
         }
 
-    export_dashboard_data(verify_recent_window(load_recent_observations()))
+    @task(
+        task_id="publish_dashboard",
+        retries=3,
+        retry_delay=timedelta(minutes=10),
+    )
+    def publish_dashboard():
+        """Send the refreshed files to GitHub, which rebuilds the public site.
+
+        Runs only after the export succeeds. Commits nothing when GitHub
+        already has the same files. The token is read here, at run time, and
+        is never returned or logged.
+        """
+        if not DASHBOARD_DATA_DIR:
+            raise ValueError(
+                "DIFFICULT_RUN_DASHBOARD_DATA_DIR is not configured"
+            )
+
+        return publish_dashboard_data(
+            data_dir=DASHBOARD_DATA_DIR,
+            repo=GITHUB_REPO,
+            token=os.getenv("DIFFICULT_RUN_GITHUB_TOKEN"),
+            branch=GITHUB_BRANCH,
+        )
+
+    exported = export_dashboard_data(
+        verify_recent_window(load_recent_observations())
+    )
+    exported >> publish_dashboard()
 
 
 difficult_run_daily()
