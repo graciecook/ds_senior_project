@@ -1,16 +1,16 @@
 {
-  "extracted_at_utc": "2026-12-09T12:22:43.001258+00:00",
-  "window_start_utc": "2026-11-29T12:22:43.001258+00:00",
-  "series_rows": 20919,
+  "extracted_at_utc": "2026-12-10T21:32:16.650616+00:00",
+  "window_start_utc": "2026-11-30T21:32:16.650616+00:00",
+  "series_rows": 20932,
   "sources": [
     {
       "station_key": "USGS:USGS-01645704",
       "parameter_key": "USGS:00060",
       "source_name": "streamflow_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:25:00+00:00",
-      "hours_since_last": 0.96,
-      "observation_count": 2624,
+      "last_observation_utc": "2026-12-10T20:25:00+00:00",
+      "hours_since_last": 1.12,
+      "observation_count": 2622,
       "provisional_share": 1.0
     },
     {
@@ -18,9 +18,9 @@
       "parameter_key": "USGS:00010",
       "source_name": "temperature_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T20:15:00+00:00",
+      "hours_since_last": 1.29,
+      "observation_count": 954,
       "provisional_share": 1.0
     },
     {
@@ -28,9 +28,9 @@
       "parameter_key": "USGS:00095",
       "source_name": "specific_conductance_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T20:15:00+00:00",
+      "hours_since_last": 1.29,
+      "observation_count": 954,
       "provisional_share": 1.0
     },
     {
@@ -38,9 +38,9 @@
       "parameter_key": "USGS:00300",
       "source_name": "dissolved_oxygen_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T20:15:00+00:00",
+      "hours_since_last": 1.29,
+      "observation_count": 954,
       "provisional_share": 1.0
     },
     {
@@ -48,9 +48,9 @@
       "parameter_key": "USGS:00400",
       "source_name": "ph_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T20:15:00+00:00",
+      "hours_since_last": 1.29,
+      "observation_count": 954,
       "provisional_share": 1.0
     },
     {
@@ -58,9 +58,9 @@
       "parameter_key": "USGS:63680",
       "source_name": "turbidity_01645704",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T20:15:00+00:00",
+      "hours_since_last": 1.29,
+      "observation_count": 953,
       "provisional_share": 1.0
     },
     {
@@ -68,9 +68,9 @@
       "parameter_key": "USGS:00060",
       "source_name": "streamflow_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:20:00+00:00",
-      "hours_since_last": 1.05,
-      "observation_count": 2868,
+      "last_observation_utc": "2026-12-10T21:20:00+00:00",
+      "hours_since_last": 0.2,
+      "observation_count": 2878,
       "provisional_share": 1.0
     },
     {
@@ -78,9 +78,9 @@
       "parameter_key": "USGS:00010",
       "source_name": "temperature_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -88,9 +88,9 @@
       "parameter_key": "USGS:00095",
       "source_name": "specific_conductance_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -98,9 +98,9 @@
       "parameter_key": "USGS:00300",
       "source_name": "dissolved_oxygen_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -108,9 +108,9 @@
       "parameter_key": "USGS:00400",
       "source_name": "ph_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -118,9 +118,9 @@
       "parameter_key": "USGS:63680",
       "source_name": "turbidity_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 929,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 910,
       "provisional_share": 1.0
     },
     {
@@ -128,9 +128,9 @@
       "parameter_key": "USGS:99133",
       "source_name": "nitrate_plus_nitrite_01645762",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -138,9 +138,9 @@
       "parameter_key": "USGS:00060",
       "source_name": "streamflow_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 956,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 959,
       "provisional_share": 1.0
     },
     {
@@ -148,9 +148,9 @@
       "parameter_key": "USGS:00010",
       "source_name": "temperature_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -158,9 +158,9 @@
       "parameter_key": "USGS:00095",
       "source_name": "specific_conductance_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -168,9 +168,9 @@
       "parameter_key": "USGS:00300",
       "source_name": "dissolved_oxygen_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -178,9 +178,9 @@
       "parameter_key": "USGS:00400",
       "source_name": "ph_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -188,9 +188,9 @@
       "parameter_key": "USGS:63680",
       "source_name": "turbidity_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 954,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -198,9 +198,9 @@
       "parameter_key": "USGS:99133",
       "source_name": "nitrate_plus_nitrite_01646000",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:15:00+00:00",
-      "hours_since_last": 1.13,
-      "observation_count": 955,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 958,
       "provisional_share": 1.0
     },
     {
@@ -208,9 +208,9 @@
       "parameter_key": "USGS:00045",
       "source_name": "rainfall_385536077204401",
       "status": "current",
-      "last_observation_utc": "2026-12-09T11:25:00+00:00",
-      "hours_since_last": 0.96,
-      "observation_count": 2867,
+      "last_observation_utc": "2026-12-10T20:25:00+00:00",
+      "hours_since_last": 1.12,
+      "observation_count": 2865,
       "provisional_share": 1.0
     },
     {
@@ -218,17 +218,17 @@
       "parameter_key": "USGS:00045",
       "source_name": "rainfall_385655077112201",
       "status": "current",
-      "last_observation_utc": "2026-12-09T12:00:00+00:00",
-      "hours_since_last": 0.38,
-      "observation_count": 2876,
+      "last_observation_utc": "2026-12-10T21:15:00+00:00",
+      "hours_since_last": 0.29,
+      "observation_count": 2877,
       "provisional_share": 1.0
     }
   ],
   "warehouse": {
-    "readings": 3919312,
+    "readings": 3923315,
     "first_observation_utc": "2023-02-01T00:00:00+00:00",
-    "pipeline_runs": 108,
-    "successful_runs": 103,
-    "last_successful_run_utc": "2026-12-09T12:05:00.623709+00:00"
+    "pipeline_runs": 109,
+    "successful_runs": 104,
+    "last_successful_run_utc": "2026-12-10T21:31:54.235336+00:00"
   }
 }
