@@ -13,7 +13,7 @@ display(lineage(["sensors", "airflow", "warehouse", "analysis", "page"], `storms
 <p class="page-intro">If rain is coming, what should you expect? Pick the amount and the gauge; the answer comes from every storm recorded since February 2023.</p>
 
 ```js
-import {stationOrder, stationColor, colorOf, fmtDate, fmtHours, pct, signedPct, logScale, stormTimeline, kaplanMeier} from "./components/storms.js";
+import {stationOrder, stationColor, colorOf, fmtDate, fmtHours, pct, signedPct, logScale, stormTimeline, kaplanMeier, keyHtml} from "./components/storms.js";
 
 const events = await FileAttachment("data/storm_events.csv").csv({typed: true});
 const curves = await FileAttachment("data/storm_curves_by_size.csv").csv({typed: true});
@@ -216,6 +216,8 @@ const pickedSeries = pickedStorm ? (await seriesForYear(pickedStorm.year)).filte
 if (pickedStorm) {
   const stormEvents = d3.sort(events.filter((d) => d.storm_id === pickedStorm.storm_id), (d) => stationOrder.indexOf(d.station));
   display(html`<div class="chart-note">${fmtDate(pickedStorm.first_peak)} · ${d3.format(".2f")(pickedStorm.rain_total)} in of rain · all three gauges, dashed lines at each gauge’s flow peak</div>`);
+  // Which line is which gauge: the colors match the Gauge picker above.
+  display(keyHtml(stationOrder.map((s) => [s === "Great Falls" ? "Great Falls (intake)" : s, colorOf(s), "swatch-line"])));
   display(resize((width) => stormTimeline({
     storm: pickedStorm,
     series: pickedSeries,

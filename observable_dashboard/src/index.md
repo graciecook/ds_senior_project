@@ -4,7 +4,7 @@ toc: false
 ---
 
 ```js
-import {stationOrder, colorOf, fmtDateTime, pct, logScale, toET} from "./components/storms.js";
+import {stationOrder, colorOf, fmtDateTime, pct, logScale, toET, kaplanMeier} from "./components/storms.js";
 
 const latest = await FileAttachment("data/live/latest_series.csv").csv({typed: true});
 const latestMeta = await FileAttachment("data/live/latest_meta.json").json();
@@ -78,12 +78,17 @@ const travel = d3.median(
 );
 const rainBins = [[0.1, 0.5, "under ½ inch"], [0.5, 1, "½ to 1 inch"], [1, 2, "1 to 2 inches"], [2, Infinity, "over 2 inches"]];
 const binOf = (rain) => rainBins.find(([lo, hi]) => rain >= lo && rain < hi);
+// Same estimate as the Storm outlook page: storms cut off before turbidity recovered still
+// count for as long as they were followed (Kaplan–Meier), so recovery is not made to look faster.
 function typicalRecovery(station, rain) {
   const bin = binOf(rain);
   if (!bin) return null;
-  const v = qualifying.filter((d) => d.station === station && d.cause === "Rain" && d.rain_total >= bin[0] && d.rain_total < bin[1] && d.turb_recovered === true);
-  return v.length >= 5 ? {hours: d3.median(v, (d) => d.turb_recovery_h), label: bin[2], n: v.length} : null;
+  const v = qualifying.filter((d) => d.station === station && d.cause === "Rain" && d.rain_total >= bin[0] && d.rain_total < bin[1] && d.turb_responded === true);
+  const km = kaplanMeier(v.map((d) => ({time: d.turb_recovery_h, recovered: d.turb_recovered})));
+  return km.n >= 5 && km.median !== null ? {hours: km.median, label: bin[2], n: km.n} : null;
 }
+// How far a recovering gauge is back toward its pre-storm level (turbidity when it has a storm reading).
+const progressOf = (r) => (r.turbidity ? r.turbidity.recovered : r.flowBack);
 ```
 
 <div class="now-header">
@@ -237,7 +242,10 @@ const headline = {
     ? `${d3.format(".2f")(rain6h)} inches of rain in the last 6 hours. Streams usually peak 3 to 7 hours after rain.`
     : `Flow is rising at ${stationOrder.filter((s) => levels.get(s) === "watch").join(" and ")}.${gfPeakExpected && gfPeakExpected > asOf ? ` If it continues, Great Falls would peak around ${timeOnly(gfPeakExpected)}.` : ""}`,
   storm: `Storm flow at ${stationOrder.filter((s) => levels.get(s) === "storm").join(", ")}.${gf.found && gf.hoursSincePeak <= 24 ? ` Great Falls is at ${d3.format(".1f")(gf.nowQ / gf.pre)}× its pre-storm flow${gf.turbidity ? `, turbidity ${d3.format(".0f")(gf.turbidity.now / gf.turbidity.pre)}×` : ""}.` : ""}${gfPeakExpected && gfPeakExpected > asOf ? ` Expect the Great Falls peak around ${timeOnly(gfPeakExpected)}.` : ""}`,
-  recovering: `The storm has passed. Great Falls is ${pct(gf.flowBack)} of the way back to its pre-storm flow${gf.turbidity ? `, turbidity ${pct(gf.turbidity.recovered)}` : ""}.${recovery ? ` After ${recovery.label} of rain, it is usually back about ${Math.round(recovery.hours)} hours after the peak (around ${timeOnly(new Date(+gf.peakT + recovery.hours * H))}).` : ""}`
+  // Describe Great Falls when it is the gauge still recovering; otherwise name the upstream gauge(s) that are.
+  recovering: levels.get("Great Falls") === "recovering"
+    ? `The storm has passed. Great Falls is ${pct(gf.flowBack)} of the way back to its pre-storm flow${gf.turbidity ? `, turbidity ${pct(gf.turbidity.recovered)}` : ""}.${recovery ? ` After ${recovery.label} of rain, it is usually back about ${Math.round(recovery.hours)} hours after the peak (around ${timeOnly(new Date(+gf.peakT + recovery.hours * H))}).` : ""}`
+    : `The storm has passed and Great Falls is back to normal. ${stationOrder.filter((s) => levels.get(s) === "recovering").map((s) => `${s} is ${pct(progressOf(rises.get(s)))} of the way back`).join("; ")}.`
 }[overall];
 display(html`<div class="verdict verdict-${overall}">
   <div class="verdict-level">${levelText[overall]}</div>
@@ -359,7 +367,7 @@ const cardFor = (station) => {
   const flow = boardOf.get(`${station}|Streamflow`);
   const turb = boardOf.get(`${station}|Turbidity`);
   const flowVsNormal = flow?.last && flow.normal.median ? flow.last.value / flow.normal.median : NaN;
-  const progress = level === "recovering" && r.turbidity ? r.turbidity.recovered : level === "recovering" ? r.flowBack : null;
+  const progress = level === "recovering" ? progressOf(r) : null;
   return html`<div class="card gauge-now">
     <div class="gauge-now-head"><span class="swatch" style="background:${colorOf(station)}"></span><b>${station}</b><span class="gauge-now-role">${roles[station]}</span><span class="level level-${level}">${levelText[level]}</span></div>
     <div class="gauge-now-figs">
