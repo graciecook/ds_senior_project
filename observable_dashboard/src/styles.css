@@ -491,3 +491,47 @@ a.lineage-step:hover { border-color: var(--blue); color: var(--blue); }
   table.board.stack-mobile td.board-high, table.board.stack-mobile td.board-low { background: #efeafd; border-radius: 6px; padding: 0.4rem 0.5rem !important; }
   table.board.stack-mobile td .board-status, table.board.stack-mobile td .board-value { display: inline; margin-left: 0.4rem; }
 }
+
+/* ---- Page menu across the top ------------------------------------------------------------ */
+#observablehq-header {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+#observablehq-header .topnav-brand {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+#observablehq-header .topnav a {
+  border-radius: 999px;
+  color: var(--muted);
+  font: 500 14px var(--sans-serif);
+  padding: 0.2rem 0.7rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#observablehq-header .topnav a:hover {
+  background: var(--blue-light);
+  color: var(--ink);
+}
+#observablehq-header .topnav a[aria-current="page"] {
+  background: var(--blue);
+  color: white;
+}
+/* On narrow screens the menu wraps onto more lines, so the bar scrolls with the page instead of staying fixed. */
+@media (max-width: 900px) {
+  #observablehq-header {
+    height: auto;
+    padding-bottom: 0.6rem;
+    position: static;
+  }
+  #observablehq-header ~ #observablehq-main {
+    margin-top: 1rem;
+  }
+}
