@@ -1,5 +1,5 @@
 {
- "extracted_at_utc": "2026-12-10T21:32:24.205725+00:00",
+ "extracted_at_utc": "2026-12-11T13:27:54.095572+00:00",
  "runs": [
   {
    "run_id": "93d662f1-963a-4acb-bf1e-5c31e7e401f7",
@@ -1308,6 +1308,30 @@
    "extracted_row_count": 11132,
    "loaded_row_count": 11132,
    "error_message": null
+  },
+  {
+   "run_id": "82813255-1ac2-4872-9133-8b9c9c771206",
+   "requested_start_date": "2026-12-08",
+   "requested_end_date": "2026-12-12",
+   "started_at_utc": "2026-12-11T12:12:32.438633+00:00",
+   "finished_at_utc": "2026-12-11T12:33:58.477875+00:00",
+   "status": "SUCCEEDED",
+   "source_count": 22,
+   "extracted_row_count": 10053,
+   "loaded_row_count": 10053,
+   "error_message": null
+  },
+  {
+   "run_id": "ee9b27b6-3686-4ceb-bdff-8a6ba133afeb",
+   "requested_start_date": "2026-12-08",
+   "requested_end_date": "2026-12-12",
+   "started_at_utc": "2026-12-11T13:27:04.580357+00:00",
+   "finished_at_utc": "2026-12-11T13:27:31.075824+00:00",
+   "status": "SUCCEEDED",
+   "source_count": 22,
+   "extracted_row_count": 10109,
+   "loaded_row_count": 10109,
+   "error_message": null
   }
  ],
  "sources": [
@@ -1315,331 +1339,331 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00060",
    "source_name": "streamflow_01645704",
-   "readings": 374929,
-   "versions": 382510,
-   "reloaded": 4255,
+   "readings": 375121,
+   "versions": 384526,
+   "reloaded": 4831,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 343128,
-   "provisional": 31801,
+   "provisional": 31993,
    "qualified": 2801,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:25:00+00:00"
+   "last_observation_utc": "2026-12-11T12:25:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00010",
    "source_name": "temperature_01645704",
-   "readings": 133133,
-   "versions": 136019,
-   "reloaded": 1532,
+   "readings": 133197,
+   "versions": 136691,
+   "reloaded": 1724,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 123671,
-   "provisional": 9462,
+   "provisional": 9526,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00095",
    "source_name": "specific_conductance_01645704",
-   "readings": 131965,
-   "versions": 134850,
-   "reloaded": 1531,
+   "readings": 132029,
+   "versions": 135522,
+   "reloaded": 1723,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 122503,
-   "provisional": 9462,
+   "provisional": 9526,
    "qualified": 2,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00300",
    "source_name": "dissolved_oxygen_01645704",
-   "readings": 128162,
-   "versions": 131047,
-   "reloaded": 1531,
+   "readings": 128226,
+   "versions": 131719,
+   "reloaded": 1723,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 118732,
-   "provisional": 9430,
+   "provisional": 9494,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00400",
    "source_name": "ph_01645704",
-   "readings": 132291,
-   "versions": 135177,
-   "reloaded": 1532,
+   "readings": 132355,
+   "versions": 135849,
+   "reloaded": 1724,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 122829,
-   "provisional": 9462,
+   "provisional": 9526,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:63680",
    "source_name": "turbidity_01645704",
-   "readings": 127874,
-   "versions": 130759,
-   "reloaded": 1531,
+   "readings": 127938,
+   "versions": 131429,
+   "reloaded": 1722,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 118425,
-   "provisional": 9449,
+   "provisional": 9513,
    "qualified": 5,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00060",
    "source_name": "streamflow_01645762",
-   "readings": 384387,
-   "versions": 392944,
-   "reloaded": 4502,
+   "readings": 384567,
+   "versions": 394970,
+   "reloaded": 5090,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 352501,
-   "provisional": 31886,
+   "provisional": 32066,
    "qualified": 1445,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:20:00+00:00"
+   "last_observation_utc": "2026-12-11T12:20:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00010",
    "source_name": "temperature_01645762",
-   "readings": 133291,
-   "versions": 136179,
-   "reloaded": 1531,
+   "readings": 133351,
+   "versions": 136855,
+   "reloaded": 1727,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 119322,
-   "provisional": 13969,
+   "provisional": 14029,
    "qualified": 6,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00095",
    "source_name": "specific_conductance_01645762",
-   "readings": 131837,
-   "versions": 134724,
-   "reloaded": 1530,
+   "readings": 131897,
+   "versions": 135400,
+   "reloaded": 1726,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 117868,
-   "provisional": 13969,
+   "provisional": 14029,
    "qualified": 8,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00300",
    "source_name": "dissolved_oxygen_01645762",
-   "readings": 132530,
-   "versions": 135419,
-   "reloaded": 1532,
+   "readings": 132590,
+   "versions": 136095,
+   "reloaded": 1728,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 118233,
-   "provisional": 14297,
+   "provisional": 14357,
    "qualified": 6,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00400",
    "source_name": "ph_01645762",
-   "readings": 131557,
-   "versions": 134446,
-   "reloaded": 1532,
+   "readings": 131617,
+   "versions": 135122,
+   "reloaded": 1728,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 117254,
-   "provisional": 14303,
+   "provisional": 14363,
    "qualified": 6,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:63680",
    "source_name": "turbidity_01645762",
-   "readings": 128984,
-   "versions": 131800,
-   "reloaded": 1499,
+   "readings": 129044,
+   "versions": 132398,
+   "reloaded": 1672,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 114848,
-   "provisional": 14136,
+   "provisional": 14196,
    "qualified": 7,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:99133",
    "source_name": "nitrate_plus_nitrite_01645762",
-   "readings": 124583,
-   "versions": 126891,
-   "reloaded": 954,
+   "readings": 124643,
+   "versions": 127567,
+   "reloaded": 1150,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 114870,
-   "provisional": 9713,
+   "provisional": 9773,
    "qualified": 3,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00060",
    "source_name": "streamflow_01646000",
-   "readings": 134648,
-   "versions": 137538,
-   "reloaded": 1533,
+   "readings": 134708,
+   "versions": 138214,
+   "reloaded": 1729,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 123694,
-   "provisional": 10954,
+   "provisional": 11014,
    "qualified": 187,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00010",
    "source_name": "temperature_01646000",
-   "readings": 133248,
-   "versions": 136134,
-   "reloaded": 1531,
+   "readings": 133308,
+   "versions": 136810,
+   "reloaded": 1727,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 121880,
-   "provisional": 11368,
+   "provisional": 11428,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00095",
    "source_name": "specific_conductance_01646000",
-   "readings": 131329,
-   "versions": 134215,
-   "reloaded": 1531,
+   "readings": 131389,
+   "versions": 134891,
+   "reloaded": 1727,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 119980,
-   "provisional": 11349,
+   "provisional": 11409,
    "qualified": 1,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00300",
    "source_name": "dissolved_oxygen_01646000",
-   "readings": 131815,
-   "versions": 134701,
-   "reloaded": 1531,
+   "readings": 131875,
+   "versions": 135377,
+   "reloaded": 1727,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 120386,
-   "provisional": 11429,
+   "provisional": 11489,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00400",
    "source_name": "ph_01646000",
-   "readings": 133147,
-   "versions": 136033,
-   "reloaded": 1531,
+   "readings": 133207,
+   "versions": 136709,
+   "reloaded": 1727,
    "value_revised": 1,
    "status_changed": 0,
    "approved": 121719,
-   "provisional": 11428,
+   "provisional": 11488,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:63680",
    "source_name": "turbidity_01646000",
-   "readings": 128589,
-   "versions": 131461,
-   "reloaded": 1518,
+   "readings": 128649,
+   "versions": 132137,
+   "reloaded": 1714,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 117225,
-   "provisional": 11364,
+   "provisional": 11424,
    "qualified": 10,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:99133",
    "source_name": "nitrate_plus_nitrite_01646000",
-   "readings": 125508,
-   "versions": 127811,
-   "reloaded": 951,
+   "readings": 125568,
+   "versions": 128487,
+   "reloaded": 1147,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 114089,
-   "provisional": 11419,
+   "provisional": 11479,
    "qualified": 27,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T12:15:00+00:00"
   },
   {
    "station_key": "USGS:USGS-385536077204401",
    "parameter_key": "USGS:00045",
    "source_name": "rainfall_385536077204401",
-   "readings": 405458,
-   "versions": 414020,
-   "reloaded": 4503,
+   "readings": 405650,
+   "versions": 416036,
+   "reloaded": 5079,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 372797,
-   "provisional": 32661,
+   "provisional": 32853,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T20:25:00+00:00"
+   "last_observation_utc": "2026-12-11T12:25:00+00:00"
   },
   {
    "station_key": "USGS:USGS-385655077112201",
    "parameter_key": "USGS:00045",
    "source_name": "rainfall_385655077112201",
-   "readings": 404050,
-   "versions": 412641,
-   "reloaded": 4512,
+   "readings": 404242,
+   "versions": 414677,
+   "reloaded": 5091,
    "value_revised": 0,
    "status_changed": 0,
    "approved": 363707,
-   "provisional": 40343,
+   "provisional": 40535,
    "qualified": 0,
    "first_observation_utc": "2023-02-01T00:00:00+00:00",
-   "last_observation_utc": "2026-12-10T21:15:00+00:00"
+   "last_observation_utc": "2026-12-11T13:15:00+00:00"
   }
  ],
  "qualifiers": [
@@ -1660,14 +1684,8 @@
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00010",
-   "day": "2026-11-10",
-   "slots": 29
-  },
-  {
-   "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:00010",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -1841,19 +1859,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00010",
    "day": "2026-12-10",
-   "slots": 62
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:00060",
-   "day": "2026-11-10",
+   "parameter_key": "USGS:00010",
+   "day": "2026-12-11",
    "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00060",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -2027,19 +2045,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00060",
    "day": "2026-12-10",
-   "slots": 62
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:00095",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00060",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00095",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -2213,19 +2231,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00095",
    "day": "2026-12-10",
-   "slots": 62
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:00300",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00095",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00300",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -2399,19 +2417,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00300",
    "day": "2026-12-10",
-   "slots": 62
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:00400",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00300",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00400",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -2585,19 +2603,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:00400",
    "day": "2026-12-10",
-   "slots": 62
+   "slots": 96
+  },
+  {
+   "station_key": "USGS:USGS-01645704",
+   "parameter_key": "USGS:00400",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:63680",
-   "day": "2026-11-10",
-   "slots": 29
-  },
-  {
-   "station_key": "USGS:USGS-01645704",
-   "parameter_key": "USGS:63680",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645704",
@@ -2771,19 +2789,19 @@
    "station_key": "USGS:USGS-01645704",
    "parameter_key": "USGS:63680",
    "day": "2026-12-10",
-   "slots": 61
+   "slots": 95
   },
   {
-   "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:00010",
-   "day": "2026-11-10",
-   "slots": 29
+   "station_key": "USGS:USGS-01645704",
+   "parameter_key": "USGS:63680",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00010",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -2957,19 +2975,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00010",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:00060",
-   "day": "2026-11-10",
+   "parameter_key": "USGS:00010",
+   "day": "2026-12-11",
    "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00060",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -3143,19 +3161,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00060",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:00095",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00060",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00095",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -3329,19 +3347,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00095",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:00300",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00095",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00300",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -3515,19 +3533,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00300",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:00400",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00300",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00400",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -3701,19 +3719,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:00400",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
+  },
+  {
+   "station_key": "USGS:USGS-01645762",
+   "parameter_key": "USGS:00400",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:63680",
-   "day": "2026-11-10",
-   "slots": 29
-  },
-  {
-   "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:63680",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -3887,19 +3905,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:63680",
    "day": "2026-12-10",
-   "slots": 48
+   "slots": 78
   },
   {
    "station_key": "USGS:USGS-01645762",
-   "parameter_key": "USGS:99133",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:63680",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:99133",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01645762",
@@ -4073,19 +4091,19 @@
    "station_key": "USGS:USGS-01645762",
    "parameter_key": "USGS:99133",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
-   "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:00010",
-   "day": "2026-11-10",
-   "slots": 29
+   "station_key": "USGS:USGS-01645762",
+   "parameter_key": "USGS:99133",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00010",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -4259,19 +4277,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00010",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:00060",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00010",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00060",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -4445,19 +4463,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00060",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:00095",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00060",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00095",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -4631,19 +4649,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00095",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:00300",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00095",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00300",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -4817,19 +4835,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00300",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:00400",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00300",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00400",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -5003,19 +5021,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:00400",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:63680",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:00400",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:63680",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -5189,19 +5207,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:63680",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
    "station_key": "USGS:USGS-01646000",
-   "parameter_key": "USGS:99133",
-   "day": "2026-11-10",
-   "slots": 29
+   "parameter_key": "USGS:63680",
+   "day": "2026-12-11",
+   "slots": 30
   },
   {
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:99133",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-01646000",
@@ -5375,19 +5393,19 @@
    "station_key": "USGS:USGS-01646000",
    "parameter_key": "USGS:99133",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
   },
   {
-   "station_key": "USGS:USGS-385536077204401",
-   "parameter_key": "USGS:00045",
-   "day": "2026-11-10",
+   "station_key": "USGS:USGS-01646000",
+   "parameter_key": "USGS:99133",
+   "day": "2026-12-11",
    "slots": 30
   },
   {
    "station_key": "USGS:USGS-385536077204401",
    "parameter_key": "USGS:00045",
    "day": "2026-11-11",
-   "slots": 96
+   "slots": 62
   },
   {
    "station_key": "USGS:USGS-385536077204401",
@@ -5561,23 +5579,23 @@
    "station_key": "USGS:USGS-385536077204401",
    "parameter_key": "USGS:00045",
    "day": "2026-12-10",
+   "slots": 96
+  },
+  {
+   "station_key": "USGS:USGS-385536077204401",
+   "parameter_key": "USGS:00045",
+   "day": "2026-12-11",
+   "slots": 30
+  },
+  {
+   "station_key": "USGS:USGS-385655077112201",
+   "parameter_key": "USGS:00045",
+   "day": "2026-11-11",
    "slots": 62
   },
   {
    "station_key": "USGS:USGS-385655077112201",
    "parameter_key": "USGS:00045",
-   "day": "2026-11-10",
-   "slots": 30
-  },
-  {
-   "station_key": "USGS:USGS-385655077112201",
-   "parameter_key": "USGS:00045",
-   "day": "2026-11-11",
-   "slots": 96
-  },
-  {
-   "station_key": "USGS:USGS-385655077112201",
-   "parameter_key": "USGS:00045",
    "day": "2026-11-12",
    "slots": 96
   },
@@ -5747,7 +5765,13 @@
    "station_key": "USGS:USGS-385655077112201",
    "parameter_key": "USGS:00045",
    "day": "2026-12-10",
-   "slots": 66
+   "slots": 96
+  },
+  {
+   "station_key": "USGS:USGS-385655077112201",
+   "parameter_key": "USGS:00045",
+   "day": "2026-12-11",
+   "slots": 34
   }
  ]
 }
