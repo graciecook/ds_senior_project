@@ -12,6 +12,7 @@ display(lineage(["sensors", "airflow", "warehouse", "page"], `pipeline records e
 
 ```js
 import {fmtDateTime, fmtDate, pct, toET} from "./components/storms.js";
+import {archived, now} from "./components/archive.js";
 
 const health = await FileAttachment("data/live/pipeline_health.json").json();
 ```
@@ -66,7 +67,7 @@ const reasonOf = (r) =>
     : (r.error_message ?? "unknown error").split(":")[0];
 const lastSuccess = d3.greatest(runs.filter((d) => d.ok), (d) => d.finished ?? d.started);
 const lastSuccessAt = lastSuccess.finished ?? lastSuccess.started;
-const sinceHours = (Date.now() - lastSuccessAt) / 3600e3;
+const sinceHours = (now() - lastSuccessAt) / 3600e3; // 0 at the last refresh while archived
 const failed = runs.filter((d) => !d.ok);
 const unfixed = failed.filter((d) => !d.fixedBy);
 
@@ -102,7 +103,9 @@ const stale = sinceHours > 36;
 const complete = recentShare >= 0.95 && (stale || unfixed.length === 0);
 const daysOld = Math.round(sinceHours / 24);
 const age = `${daysOld} day${daysOld === 1 ? "" : "s"} old`;
-const verdict = stale
+const verdict = archived
+  ? complete ? "complete and checked as of the last refresh" : "from the last refresh, with some gaps"
+  : stale
   ? complete ? `complete and checked, but ${age}` : `${age} and has gaps`
   : complete ? "current, complete and checked" : "current, but has gaps";
 ```
@@ -111,7 +114,7 @@ const verdict = stale
 display(html`<div class="outlook">
   <div class="outlook-head">Can the numbers be trusted? <b>The data is ${verdict}.</b></div>
   <div class="outlook-tiles">
-    <div><div class="fig-label">Last successful load</div><div class="fig-value">${d3.utcFormat("%b %-d")(toET(lastSuccessAt))}</div><div class="fig-sub">${stale ? html`<span class="chip chip-warn">⚠ ${daysOld} days ago</span>` : sinceHours < 1 ? "less than an hour ago" : `${Math.round(sinceHours)} hour${Math.round(sinceHours) === 1 ? "" : "s"} ago`}</div></div>
+    <div><div class="fig-label">Last successful load</div><div class="fig-value">${d3.utcFormat("%b %-d")(toET(lastSuccessAt))}</div><div class="fig-sub">${archived ? "the final daily run" : stale ? html`<span class="chip chip-warn">⚠ ${daysOld} days ago</span>` : sinceHours < 1 ? "less than an hour ago" : `${Math.round(sinceHours)} hour${Math.round(sinceHours) === 1 ? "" : "s"} ago`}</div></div>
     <div><div class="fig-label">Runs succeeded</div><div class="fig-value">${runs.length - failed.length} of ${runs.length}</div><div class="fig-sub">${unfixed.length ? `${unfixed.length} failed window not yet reloaded` : "every failed window reloaded"}</div></div>
     <div class="outlook-back"><div class="fig-label">Readings arrived</div><div class="fig-value">${pct(recentShare)}</div><div class="fig-sub">last 7 loaded days, all ${feeds.length} feeds</div></div>
     <div><div class="fig-label">Approved by USGS</div><div class="fig-value">${pct(approvedShare)}</div><div class="fig-sub">the rest are provisional</div></div>

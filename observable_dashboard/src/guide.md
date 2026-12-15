@@ -12,6 +12,7 @@ display(lineage(["sensors", "airflow", "warehouse", "analysis", "page"], `checks
 
 ```js
 import {toET, pct} from "./components/storms.js";
+import {now} from "./components/archive.js";
 
 const summary = await FileAttachment("data/flag_summary.csv").csv({typed: true});
 const flagEpisodes = await FileAttachment("data/flag_episodes.csv").csv({typed: true});
@@ -124,7 +125,7 @@ display(html`<p class="chart-note">Checks raised per year in each month at Great
 
 ```js
 // ---- Measurement cards -------------------------------------------------------------------------
-const today = toET(new Date());
+const today = toET(now()); // the last refresh while archived
 const doyOf = (month, day) => Math.round((Date.UTC(2000, month, day) - Date.UTC(2000, 0, 1)) / 864e5);
 const target = doyOf(today.getUTCMonth(), today.getUTCDate());
 const normalNow = (indicator) => {

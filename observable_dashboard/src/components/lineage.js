@@ -2,6 +2,7 @@
 // USGS sensors → daily Airflow pipeline → BigQuery warehouse (→ R analysis) → this page.
 import * as d3 from "npm:d3";
 import {html} from "npm:htl";
+import {archiveBanner} from "./archive.js";
 
 const steps = {
   sensors: {label: "USGS sensors", title: "3 stream gauges and 2 rain gauges in the watershed, reporting every 5 to 15 minutes"},
@@ -20,7 +21,8 @@ export function lineage(path, note, {links = true} = {}) {
       ? html`<a class=${cls} href=${s.href} title=${s.title}>${s.label}</a>`
       : html`<span class=${cls} title=${s.title ?? ""}>${s.label}</span>`;
   };
-  return html`<div class="lineage" role="note" aria-label="Where this page’s data comes from">${path.flatMap((key, i) =>
+  // Every page starts with this line, so the archive note goes here too.
+  return html`${archiveBanner()}<div class="lineage" role="note" aria-label="Where this page’s data comes from">${path.flatMap((key, i) =>
     i ? [html`<span class="lineage-arrow" aria-hidden="true">→</span>`, pill(key)] : [pill(key)]
   )}${note ? html`<span class="lineage-note">${note}</span>` : ""}</div>`;
 }

@@ -535,3 +535,18 @@ a.lineage-step:hover { border-color: var(--blue); color: var(--blue); }
     margin-top: 1rem;
   }
 }
+
+/* ---- Archive note (see components/archive.js) --------------------------------------------- */
+.archive-banner {
+  background: #f1f4f7;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--muted);
+  border-radius: 8px;
+  color: var(--ink);
+  font: 14px/1.5 var(--sans-serif);
+  margin: 0 0 1rem;
+  max-width: 62rem;
+  padding: 0.7rem 1rem;
+}
+.archive-banner a { white-space: nowrap; }
+.chip-archived { background: #f1f4f7; border-color: #b9c4cf; color: #3d4d5c; }

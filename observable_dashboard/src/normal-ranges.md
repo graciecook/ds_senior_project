@@ -7,13 +7,14 @@ toc: false
 
 ```js
 import {lineage, recordText} from "./components/lineage.js";
-display(lineage(["sensors", "airflow", "warehouse", "analysis", "page"], `ranges from ${recordText(d3.utcDay.offset(d3.min(history, (d) => d.day), 1), d3.max(history, (d) => d.day)) /* the first Eastern day is partial */}; latest reading from the daily refresh`));
+display(lineage(["sensors", "airflow", "warehouse", "analysis", "page"], `ranges from ${recordText(d3.utcDay.offset(d3.min(history, (d) => d.day), 1), d3.max(history, (d) => d.day)) /* the first Eastern day is partial */}; latest reading from the ${archived ? "last" : "daily"} refresh`));
 ```
 
 <p class="page-intro">What is normal for this time of year? Pick a measurement, a gauge and a date. These are the same ranges the Now page uses to flag readings.</p>
 
 ```js
 import {stationOrder, colorOf, pct, logScale, toET} from "./components/storms.js";
+import {archived, now} from "./components/archive.js";
 
 const history = await FileAttachment("data/historical_daily.csv").csv({typed: true});
 const latest = await FileAttachment("data/live/latest_series.csv").csv({typed: true});
@@ -33,7 +34,7 @@ const measureInput = Inputs.select(measures, {label: "Measurement", format: (d) 
 const measure = Generators.input(measureInput);
 const gaugeInput = Inputs.radio(stationOrder, {label: "Gauge", value: "Great Falls", format: (s) => html`<span><span class="swatch" style="background:${colorOf(s)}"></span>${s}</span>`});
 const gauge = Generators.input(gaugeInput);
-const today = toET(new Date());
+const today = toET(now()); // the last refresh while archived
 const dateInput = Inputs.date({label: "Date", value: new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()))});
 const date = Generators.input(dateInput);
 display(html`<div class="controls outlook-controls">${measureInput}${gaugeInput}${dateInput}</div>`);

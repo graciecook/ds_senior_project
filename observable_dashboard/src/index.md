@@ -4,7 +4,8 @@ toc: false
 ---
 
 ```js
-import {stationOrder, colorOf, fmtDateTime, pct, logScale, toET, kaplanMeier} from "./components/storms.js";
+import {stationOrder, colorOf, fmtDate, fmtDateTime, pct, logScale, toET, kaplanMeier} from "./components/storms.js";
+import {archived, archivedAt, now} from "./components/archive.js";
 
 const latest = await FileAttachment("data/live/latest_series.csv").csv({typed: true});
 const latestMeta = await FileAttachment("data/live/latest_meta.json").json();
@@ -92,7 +93,7 @@ const progressOf = (r) => (r.turbidity ? r.turbidity.recovered : r.flowBack);
 ```
 
 <div class="now-header">
-  <h1>Difficult Run right now</h1>
+  <h1>Difficult Run ${archived ? `on ${fmtDate(archivedAt)}` : "right now"}</h1>
   <p>Screening view for the streams feeding a hypothetical water intake at Great Falls.</p>
 </div>
 
@@ -109,10 +110,18 @@ const replayHour = Generators.input(replayInput);
 ```js
 const asOf = replayHour >= spanHours ? dataEnd : new Date(+windowStart + replayHour * H);
 const replaying = replayHour < spanHours;
-const ageHours = (Date.now() - dataEnd) / H;
+const ageHours = (now() - dataEnd) / H;
+const [chipClass, chipText] = replaying ? ["chip chip-unusual", "⟲ Replay"]
+  : archived ? ["chip chip-archived", "Archived"]
+  : ageHours > 36 ? ["chip chip-warn", "⚠ Not current"]
+  : ["chip chip-ok", "● Live"];
+const freshness = replaying ? ""
+  : archived ? " · the last daily refresh before updates ended"
+  : ageHours > 36 ? ` · last refresh ${Math.round(ageHours / 24)} days ago`
+  : " · refreshes every morning";
 display(html`<div class="now-meta">
-  <span class="${replaying ? "chip chip-unusual" : ageHours > 36 ? "chip chip-warn" : "chip chip-ok"}">${replaying ? "⟲ Replay" : ageHours > 36 ? "⚠ Not current" : "● Live"}</span>
-  <span>Showing data as of <b>${fmtDateTime(asOf)}</b> Eastern${replaying ? "" : ageHours > 36 ? ` · last refresh ${Math.round(ageHours / 24)} days ago` : " · refreshes every morning"} · ${latestMeta.sources.filter((s) => s.status === "current").length} of ${latestMeta.sources.length} feeds reported</span>
+  <span class="${chipClass}">${chipText}</span>
+  <span>Showing data as of <b>${fmtDateTime(asOf)}</b> Eastern${freshness} · ${latestMeta.sources.filter((s) => s.status === "current").length} of ${latestMeta.sources.length} feeds reported</span>
   <label class="replay">Replay the last 10 days ${replayInput}</label>
 </div>`);
 ```
